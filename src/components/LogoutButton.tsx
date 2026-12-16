@@ -24,7 +24,7 @@ export function LogoutButton() {
     <button
       onClick={handleLogout}
       disabled={loading}
-      className="flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-xs font-medium text-slate-400 hover:text-white bg-slate-900 hover:bg-slate-800 border border-slate-800 transition disabled:opacity-50"
+      className="flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-xs font-medium text-[#86b5a0] hover:text-[#d1fae5] bg-[#081712] hover:bg-[#0e2a1f] border border-[#163a2c] transition disabled:opacity-50 cursor-pointer"
     >
       <LogOut className="w-3.5 h-3.5" />
       <span>{loading ? 'Keluar...' : 'Keluar'}</span>

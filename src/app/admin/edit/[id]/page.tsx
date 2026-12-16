@@ -23,18 +23,18 @@ export default async function EditItemPage({ params }: Props) {
   }
 
   return (
-    <div className="min-h-screen bg-[var(--background)] text-slate-100 pb-20">
-      <header className="border-b border-slate-800 bg-slate-950/80 backdrop-blur-md sticky top-0 z-30">
+    <div className="min-h-screen bg-[var(--background)] text-[#d8efe4] pb-20">
+      <header className="border-b border-[#163a2c] bg-[#040d0a]/90 backdrop-blur-md sticky top-0 z-30">
         <div className="max-w-4xl mx-auto px-4 h-16 flex items-center justify-between">
           <Link
             href="/admin"
-            className="flex items-center gap-2 text-xs font-medium text-slate-400 hover:text-white transition"
+            className="flex items-center gap-2 text-xs font-medium text-[#86b5a0] hover:text-[#d1fae5] transition"
           >
             <ArrowLeft className="w-4 h-4" />
             <span>Kembali ke Dashboard</span>
           </Link>
-          <div className="text-xs font-semibold text-slate-300 flex items-center gap-1.5">
-            <Edit3 className="w-3.5 h-3.5 text-indigo-400" />
+          <div className="text-xs font-semibold text-[#6ee7b7] flex items-center gap-1.5">
+            <Edit3 className="w-3.5 h-3.5 text-[#34d399]" />
             <span>Edit Data</span>
           </div>
         </div>
@@ -42,9 +42,9 @@ export default async function EditItemPage({ params }: Props) {
 
       <main className="max-w-4xl mx-auto px-4 pt-8">
         <div className="mb-8">
-          <h1 className="text-2xl font-bold text-white">Edit: {item.title}</h1>
-          <p className="text-xs text-slate-400 mt-1">
-            Perbarui deskripsi, link tugas, status pengerjaan, atau feedback dosen.
+          <h1 className="text-2xl font-bold text-[#d1fae5]">Edit: {item.title}</h1>
+          <p className="text-xs text-[#7ea896] mt-1">
+            Perbarui isi artikel/deskripsi, lampiran dokumen, status pengerjaan, atau feedback dosen.
           </p>
         </div>
 

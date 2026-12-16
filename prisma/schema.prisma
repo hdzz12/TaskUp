@@ -10,7 +10,7 @@ model Item {
   id               String   @id @default(cuid())
   title            String
   slug             String   @unique
-  type             String   @default("TUGAS") // "TUGAS" or "PORTO"
+  type             String   @default("TUGAS") // "TUGAS", "PORTO", or "BLOG"
   summary          String?
   description      String   @default("")
   category         String   @default("Pemrograman Web")

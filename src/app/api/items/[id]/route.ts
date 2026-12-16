@@ -32,10 +32,18 @@ export async function PUT(
     const { id } = await params;
     const body = await request.json();
 
-    const updated = await updateItem(id, {
+    const updatePayload = {
       ...body,
-      techStack: typeof body.techStack === 'string' ? body.techStack : JSON.stringify(body.techStack || []),
-    });
+    };
+
+    if (body.techStack !== undefined) {
+      updatePayload.techStack =
+        typeof body.techStack === 'string'
+          ? body.techStack
+          : JSON.stringify(body.techStack || []);
+    }
+
+    const updated = await updateItem(id, updatePayload);
 
     if (!updated) {
       return NextResponse.json({ error: 'Item tidak ditemukan.' }, { status: 404 });

@@ -178,4 +178,44 @@ Proyek portofolio desain produk digital berfokus pada perbaikan user flow transa
     createdAt: '2026-07-15T09:00:00.000Z',
     updatedAt: '2026-08-01T15:30:00.000Z',
   },
+  {
+    id: 'item-6',
+    title: 'Resume Jurnal: Optimasi Efisiensi Energi pada Smart Microgrid Berbasis IoT & Kontrol PID',
+    slug: 'resume-jurnal-smart-microgrid-iot',
+    type: 'BLOG',
+    summary: 'Ringkasan dan tinjauan kritis jurnal IEEE mengenai sistem manajemen daya adaptif untuk jaringan mikro energi terbarukan.',
+    description: `### Identitas Jurnal
+- **Judul Asli**: *Adaptive Energy Management for IoT-Enabled Solar-Wind Microgrids Using Fuzzy-PID Control*
+- **Penulis & Tahun**: R. Pratama, L. Wijaya, & H. Santoso (2025)
+- **Penerbit**: IEEE Transactions on Sustainable Energy
+
+### Latar Belakang Masalah
+Integrasi pembangkit energi terbarukan seperti panel surya (PV) dan turbin angin pada skala *microgrid* sering menghadapi fluktuasi beban dan intermitensi sumber daya. Jurnal ini mengusulkan arsitektur kendali hibrida berbasis **IoT Telemetry** dan **Fuzzy-PID Controller** untuk menjaga kestabilan tegangan bus DC dan memperpanjang umur baterai penyimpan.
+
+### Metodologi & Arsitektur Sistem
+1. **Akuisisi Data Real-time**: Node sensor ESP32 membaca arus, tegangan, dan iradiasi matahari setiap 500 ms menggunakan protokol MQTT.
+2. **Kontroler Fuzzy-PID**: Menyesuaikan parameter $K_p$, $K_i$, dan $K_d$ secara dinamis berdasarkan tingkat *State of Charge* (SoC) baterai dan lonjakan beban.
+3. **Simulasi & Uji Lapangan**: Pengujian dilakukan di MATLAB/Simulink serta prototipe skala laboratorium berkapasitas 1.5 kWp.
+
+### Temuan Utama & Kesimpulan
+> Metode Fuzzy-PID berhasil menurunkan *voltage overshoot* hingga 38% dan meningkatkan efisiensi distribusi daya sebesar 12.4% dibandingkan kontroler PID konvensional.
+
+**Catatan Resume:** Pendekatan ini sangat relevan untuk diterapkan pada studi tugas akhir Teknik Elektro, khususnya pada perancangan inverter pintar berbiaya rendah dengan modul pemantauan web.
+`,
+    category: 'Resume Jurnal',
+    subject: 'Sistem Tenaga & Energi Terbarukan',
+    lecturer: 'IEEE Transactions / R. Pratama et al.',
+    semester: 'Vol. 16, No. 2 (2025)',
+    status: 'SELESAI',
+    grade: null,
+    lecturerFeedback: null,
+    repoUrl: null,
+    demoUrl: 'https://ieeexplore.ieee.org',
+    fileUrl: 'https://drive.google.com',
+    coverImage: null,
+    techStack: JSON.stringify(['Smart Microgrid', 'IoT', 'Fuzzy-PID', 'Energi Terbarukan', 'Resume Jurnal']),
+    featured: true,
+    createdAt: '2026-11-05T09:00:00.000Z',
+    updatedAt: '2026-11-05T09:00:00.000Z',
+  },
 ];

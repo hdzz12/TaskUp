@@ -14,7 +14,7 @@ export function StatusBadge({ status, size = 'sm' }: Props) {
     case 'SIAP_DICEK':
       return (
         <span
-          className={`inline-flex items-center gap-1.5 rounded-full font-medium bg-emerald-500/10 text-emerald-400 border border-emerald-500/20 ${sizeClasses}`}
+          className={`inline-flex items-center gap-1.5 rounded-full font-medium bg-[#10b981]/15 text-[#6ee7b7] border border-[#10b981]/30 ${sizeClasses}`}
         >
           <Clock className="w-3.5 h-3.5" />
           Siap Dicek Dosen
@@ -23,7 +23,7 @@ export function StatusBadge({ status, size = 'sm' }: Props) {
     case 'REVISI':
       return (
         <span
-          className={`inline-flex items-center gap-1.5 rounded-full font-medium bg-amber-500/10 text-amber-400 border border-amber-500/20 ${sizeClasses}`}
+          className={`inline-flex items-center gap-1.5 rounded-full font-medium bg-amber-500/10 text-amber-300 border border-amber-500/25 ${sizeClasses}`}
         >
           <AlertCircle className="w-3.5 h-3.5" />
           Perlu Revisi
@@ -32,17 +32,17 @@ export function StatusBadge({ status, size = 'sm' }: Props) {
     case 'SELESAI':
       return (
         <span
-          className={`inline-flex items-center gap-1.5 rounded-full font-medium bg-indigo-500/10 text-indigo-400 border border-indigo-500/20 ${sizeClasses}`}
+          className={`inline-flex items-center gap-1.5 rounded-full font-medium bg-[#0d7a55]/25 text-[#a7f3d0] border border-[#10b981]/35 ${sizeClasses}`}
         >
-          <CheckCircle2 className="w-3.5 h-3.5" />
-          Selesai / Dinilai
+          <CheckCircle2 className="w-3.5 h-3.5 text-[#34d399]" />
+          Selesai / Terbit
         </span>
       );
     case 'DRAFT':
     default:
       return (
         <span
-          className={`inline-flex items-center gap-1.5 rounded-full font-medium bg-slate-500/10 text-slate-400 border border-slate-500/20 ${sizeClasses}`}
+          className={`inline-flex items-center gap-1.5 rounded-full font-medium bg-[#0b2219] text-[#7ea896] border border-[#1a4736] ${sizeClasses}`}
         >
           <FileEdit className="w-3.5 h-3.5" />
           Draft Pengerjaan

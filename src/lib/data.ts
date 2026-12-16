@@ -1,6 +1,6 @@
 import fs from 'fs';
 import path from 'path';
-import { Item, ItemType, AssignmentStatus } from './types';
+import { Item } from './types';
 import { defaultItems } from './defaultData';
 import { getPrismaClient } from './prisma';
 
@@ -134,7 +134,13 @@ export async function getItemById(id: string): Promise<Item | null> {
 
 export async function createItem(data: Omit<Item, 'id' | 'createdAt' | 'updatedAt'>): Promise<Item> {
   const prisma = getPrismaClient();
-  const slug = data.slug || data.title.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/(^-|-$)/g, '');
+  const baseSlug =
+    data.slug ||
+    data.title
+      .toLowerCase()
+      .replace(/[^a-z0-9]+/g, '-')
+      .replace(/(^-|-$)/g, '');
+  const slug = `${baseSlug || 'item'}-${Date.now().toString(36).slice(-4)}`;
 
   if (prisma) {
     try {
