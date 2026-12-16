@@ -37,7 +37,7 @@ export function HeroSection({ stats }: Props) {
               </span>
             </h1>
             <p className="text-lg font-medium text-[#a2c5bc]">
-              {hafidzProfile.role} â€”{' '}
+              {hafidzProfile.role} {' '}
               <span className="text-[#5ea898] font-semibold">{hafidzProfile.major}</span>
             </p>
           </div>
