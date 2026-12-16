@@ -5,12 +5,12 @@ import { hafidzProfile } from '@/lib/profile';
 
 export function Footer() {
   return (
-    <footer className="w-full border-t border-[#143528] bg-[#040d0a] mt-auto py-12 text-[#86b5a0]">
+    <footer className="w-full border-t border-[#1b3831] bg-[#091311] mt-auto py-12 text-[#8bb0a7]">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex flex-col md:flex-row items-center justify-between gap-6">
           <div>
-            <p className="font-semibold text-[#a7f3d0]">{hafidzProfile.name}</p>
-            <p className="text-sm text-[#648d7c] mt-1">
+            <p className="font-semibold text-[#b5ddd4]">{hafidzProfile.name}</p>
+            <p className="text-sm text-[#64887f] mt-1">
               Hubungi saya melalui email atau kunjungi profil GitHub dan LinkedIn saya untuk informasi lebih lanjut.
             </p>
           </div>
@@ -20,7 +20,7 @@ export function Footer() {
               href={hafidzProfile.github}
               target="_blank"
               rel="noopener noreferrer"
-              className="p-2.5 rounded-lg bg-[#081712] hover:bg-[#0e2a1f] text-[#7ea896] hover:text-[#6ee7b7] border border-[#163a2c] transition"
+              className="p-2.5 rounded-lg bg-[#0f1e1b] hover:bg-[#17302a] text-[#7ea39a] hover:text-[#84c2b5] border border-[#1f3f38] transition"
               aria-label="GitHub"
             >
               <GithubIcon className="w-4 h-4" />
@@ -29,14 +29,14 @@ export function Footer() {
               href={hafidzProfile.linkedin}
               target="_blank"
               rel="noopener noreferrer"
-              className="p-2.5 rounded-lg bg-[#081712] hover:bg-[#0e2a1f] text-[#7ea896] hover:text-[#6ee7b7] border border-[#163a2c] transition"
+              className="p-2.5 rounded-lg bg-[#0f1e1b] hover:bg-[#17302a] text-[#7ea39a] hover:text-[#84c2b5] border border-[#1f3f38] transition"
               aria-label="LinkedIn"
             >
               <LinkedinIcon className="w-4 h-4" />
             </a>
             <a
               href={`mailto:${hafidzProfile.email}`}
-              className="p-2.5 rounded-lg bg-[#081712] hover:bg-[#0e2a1f] text-[#7ea896] hover:text-[#6ee7b7] border border-[#163a2c] transition"
+              className="p-2.5 rounded-lg bg-[#0f1e1b] hover:bg-[#17302a] text-[#7ea39a] hover:text-[#84c2b5] border border-[#1f3f38] transition"
               aria-label="Email"
             >
               <Mail className="w-4 h-4" />
@@ -44,15 +44,15 @@ export function Footer() {
           </div>
         </div>
 
-        <div className="mt-8 pt-8 border-t border-[#102b20] flex flex-col sm:flex-row items-center justify-between text-xs text-[#547b6b] gap-4">
+        <div className="mt-8 pt-8 border-t border-[#19322c] flex flex-col sm:flex-row items-center justify-between text-xs text-[#56786f] gap-4">
           <p>
-            © {new Date().getFullYear()} Muhammad Hafidz. Hosted on Vercel & Powered by Neon PostgreSQL.
-            <Link href="/login" className="text-[#6ee7b7]/70 hover:text-[#6ee7b7] transition ml-2">
-              • Login Admin
+            Â© {new Date().getFullYear()} Muhammad Hafidz. Hosted on Vercel & Powered by Neon PostgreSQL.
+            <Link href="/login" className="text-[#84c2b5]/70 hover:text-[#84c2b5] transition ml-2">
+              â€¢ Login Admin
             </Link>
           </p>
           <p className="flex items-center gap-1">
-            Dibangun dengan <Heart className="w-3.5 h-3.5 text-[#10b981] fill-[#10b981] inline" /> Next.js & Tailwind
+            Dibangun dengan <Heart className="w-3.5 h-3.5 text-[#3e8e7e] fill-[#3e8e7e] inline" /> Next.js & Tailwind
           </p>
         </div>
       </div>

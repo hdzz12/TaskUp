@@ -256,8 +256,8 @@ export function ItemForm({ initialData, isEditing = false }: Props) {
       )}
 
       {/* Select Type: Tugas Kuliah vs Proyek Portofolio vs Blog & Resume Jurnal */}
-      <div className="p-6 rounded-2xl bg-[#081712]/80 border border-[#163a2c] space-y-3">
-        <label className="block text-xs font-semibold text-[#a7f3d0] uppercase tracking-wider">
+      <div className="p-6 rounded-2xl bg-[#0f1e1b]/80 border border-[#1f3f38] space-y-3">
+        <label className="block text-xs font-semibold text-[#b5ddd4] uppercase tracking-wider">
           Pilih Tipe Konten
         </label>
         <div className="grid grid-cols-1 sm:grid-cols-3 gap-4">
@@ -266,22 +266,22 @@ export function ItemForm({ initialData, isEditing = false }: Props) {
             onClick={() => handleTypeSwitch('TUGAS')}
             className={`p-4 rounded-xl border flex items-start gap-3 text-left transition cursor-pointer ${
               type === 'TUGAS'
-                ? 'bg-[#0d7a55]/25 border-[#10b981] text-[#ecfdf5] shadow-lg shadow-[#10b981]/10'
-                : 'bg-[#040d0a] border-[#163a2c] text-[#86b5a0] hover:border-[#245e48]'
+                ? 'bg-[#3e8e7e]/25 border-[#3e8e7e] text-[#edf7f5] shadow-lg shadow-[#3e8e7e]/10'
+                : 'bg-[#091311] border-[#1f3f38] text-[#8bb0a7] hover:border-[#316659]'
             }`}
           >
             <div
               className={`p-2 rounded-lg shrink-0 ${
                 type === 'TUGAS'
-                  ? 'bg-[#0d7a55] text-[#ecfdf5]'
-                  : 'bg-[#0c241b] text-[#6ee7b7]'
+                  ? 'bg-[#3e8e7e] text-[#edf7f5]'
+                  : 'bg-[#152a25] text-[#84c2b5]'
               }`}
             >
               <GraduationCap className="w-5 h-5" />
             </div>
             <div>
-              <div className="font-semibold text-sm text-[#d1fae5]">Tugas Kuliah</div>
-              <div className="text-xs text-[#7ea896] mt-0.5">
+              <div className="font-semibold text-sm text-[#dceee9]">Tugas Kuliah</div>
+              <div className="text-xs text-[#7ea39a] mt-0.5">
                 Untuk diperiksa dosen: mata kuliah, status cek, dan feedback.
               </div>
             </div>
@@ -292,22 +292,22 @@ export function ItemForm({ initialData, isEditing = false }: Props) {
             onClick={() => handleTypeSwitch('PORTO')}
             className={`p-4 rounded-xl border flex items-start gap-3 text-left transition cursor-pointer ${
               type === 'PORTO'
-                ? 'bg-[#0d7a55]/25 border-[#10b981] text-[#ecfdf5] shadow-lg shadow-[#10b981]/10'
-                : 'bg-[#040d0a] border-[#163a2c] text-[#86b5a0] hover:border-[#245e48]'
+                ? 'bg-[#3e8e7e]/25 border-[#3e8e7e] text-[#edf7f5] shadow-lg shadow-[#3e8e7e]/10'
+                : 'bg-[#091311] border-[#1f3f38] text-[#8bb0a7] hover:border-[#316659]'
             }`}
           >
             <div
               className={`p-2 rounded-lg shrink-0 ${
                 type === 'PORTO'
-                  ? 'bg-[#0d7a55] text-[#ecfdf5]'
-                  : 'bg-[#0c241b] text-[#6ee7b7]'
+                  ? 'bg-[#3e8e7e] text-[#edf7f5]'
+                  : 'bg-[#152a25] text-[#84c2b5]'
               }`}
             >
               <FolderGit2 className="w-5 h-5" />
             </div>
             <div>
-              <div className="font-semibold text-sm text-[#d1fae5]">Portofolio</div>
-              <div className="text-xs text-[#7ea896] mt-0.5">
+              <div className="font-semibold text-sm text-[#dceee9]">Portofolio</div>
+              <div className="text-xs text-[#7ea39a] mt-0.5">
                 Showcase proyek pribadi, studi kasus, & eksplorasi teknologi.
               </div>
             </div>
@@ -318,22 +318,22 @@ export function ItemForm({ initialData, isEditing = false }: Props) {
             onClick={() => handleTypeSwitch('BLOG')}
             className={`p-4 rounded-xl border flex items-start gap-3 text-left transition cursor-pointer ${
               type === 'BLOG'
-                ? 'bg-[#0d7a55]/25 border-[#10b981] text-[#ecfdf5] shadow-lg shadow-[#10b981]/10'
-                : 'bg-[#040d0a] border-[#163a2c] text-[#86b5a0] hover:border-[#245e48]'
+                ? 'bg-[#3e8e7e]/25 border-[#3e8e7e] text-[#edf7f5] shadow-lg shadow-[#3e8e7e]/10'
+                : 'bg-[#091311] border-[#1f3f38] text-[#8bb0a7] hover:border-[#316659]'
             }`}
           >
             <div
               className={`p-2 rounded-lg shrink-0 ${
                 type === 'BLOG'
-                  ? 'bg-[#0d7a55] text-[#ecfdf5]'
-                  : 'bg-[#0c241b] text-[#6ee7b7]'
+                  ? 'bg-[#3e8e7e] text-[#edf7f5]'
+                  : 'bg-[#152a25] text-[#84c2b5]'
               }`}
             >
               <BookOpenText className="w-5 h-5" />
             </div>
             <div>
-              <div className="font-semibold text-sm text-[#d1fae5]">Blog & Resume Jurnal</div>
-              <div className="text-xs text-[#7ea896] mt-0.5">
+              <div className="font-semibold text-sm text-[#dceee9]">Blog & Resume Jurnal</div>
+              <div className="text-xs text-[#7ea39a] mt-0.5">
                 Tulis resume jurnal ilmiah, ulasan paper, atau catatan kuliah.
               </div>
             </div>
@@ -342,11 +342,11 @@ export function ItemForm({ initialData, isEditing = false }: Props) {
       </div>
 
       {/* Main Info */}
-      <div className="p-6 rounded-2xl bg-[#081712]/80 border border-[#163a2c] space-y-4">
-        <h3 className="text-sm font-bold text-[#a7f3d0]">Informasi Utama</h3>
+      <div className="p-6 rounded-2xl bg-[#0f1e1b]/80 border border-[#1f3f38] space-y-4">
+        <h3 className="text-sm font-bold text-[#b5ddd4]">Informasi Utama</h3>
 
         <div>
-          <label className="block text-xs font-medium text-[#86b5a0] mb-1">
+          <label className="block text-xs font-medium text-[#8bb0a7] mb-1">
             Judul{' '}
             {type === 'TUGAS'
               ? 'Tugas Kuliah'
@@ -365,13 +365,13 @@ export function ItemForm({ initialData, isEditing = false }: Props) {
                 : 'Contoh: Implementasi Algoritma Dijkstra Pada Rute Angkutan Kota'
             }
             required
-            className="w-full px-4 py-2.5 text-sm rounded-xl bg-[#040d0a] border border-[#163a2c] text-[#d1fae5] placeholder-[#4a6f5f] focus:outline-none focus:border-[#10b981]"
+            className="w-full px-4 py-2.5 text-sm rounded-xl bg-[#091311] border border-[#1f3f38] text-[#dceee9] placeholder-[#4b6b63] focus:outline-none focus:border-[#3e8e7e]"
           />
         </div>
 
         <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
           <div>
-            <label className="block text-xs font-medium text-[#86b5a0] mb-1">Kategori</label>
+            <label className="block text-xs font-medium text-[#8bb0a7] mb-1">Kategori</label>
             <input
               type="text"
               value={category}
@@ -381,18 +381,18 @@ export function ItemForm({ initialData, isEditing = false }: Props) {
                   ? 'Contoh: Resume Jurnal, Review Paper, Catatan Kuliah'
                   : 'Contoh: Pemrograman Web, Sistem Tenaga, IoT, Jaringan'
               }
-              className="w-full px-4 py-2.5 text-sm rounded-xl bg-[#040d0a] border border-[#163a2c] text-[#d1fae5] placeholder-[#4a6f5f] focus:outline-none focus:border-[#10b981]"
+              className="w-full px-4 py-2.5 text-sm rounded-xl bg-[#091311] border border-[#1f3f38] text-[#dceee9] placeholder-[#4b6b63] focus:outline-none focus:border-[#3e8e7e]"
             />
           </div>
 
           <div>
-            <label className="block text-xs font-medium text-[#86b5a0] mb-1">
+            <label className="block text-xs font-medium text-[#8bb0a7] mb-1">
               {type === 'BLOG' ? 'Status Publikasi / Review' : 'Status Pengerjaan'}
             </label>
             <select
               value={status}
               onChange={(e) => setStatus(e.target.value as AssignmentStatus)}
-              className="w-full px-4 py-2.5 text-sm rounded-xl bg-[#040d0a] border border-[#163a2c] text-[#d1fae5] focus:outline-none focus:border-[#10b981]"
+              className="w-full px-4 py-2.5 text-sm rounded-xl bg-[#091311] border border-[#1f3f38] text-[#dceee9] focus:outline-none focus:border-[#3e8e7e]"
             >
               <option value="SIAP_DICEK">Siap Dicek Dosen (Menunggu Penilaian)</option>
               <option value="REVISI">Perlu Revisi</option>
@@ -403,7 +403,7 @@ export function ItemForm({ initialData, isEditing = false }: Props) {
         </div>
 
         <div>
-          <label className="block text-xs font-medium text-[#86b5a0] mb-1">
+          <label className="block text-xs font-medium text-[#8bb0a7] mb-1">
             Ringkasan Singkat (Summary)
           </label>
           <input
@@ -411,15 +411,15 @@ export function ItemForm({ initialData, isEditing = false }: Props) {
             value={summary}
             onChange={(e) => setSummary(e.target.value)}
             placeholder="1-2 kalimat ringkas untuk kartu tampilan di beranda..."
-            className="w-full px-4 py-2.5 text-sm rounded-xl bg-[#040d0a] border border-[#163a2c] text-[#d1fae5] placeholder-[#4a6f5f] focus:outline-none focus:border-[#10b981]"
+            className="w-full px-4 py-2.5 text-sm rounded-xl bg-[#091311] border border-[#1f3f38] text-[#dceee9] placeholder-[#4b6b63] focus:outline-none focus:border-[#3e8e7e]"
           />
         </div>
       </div>
 
       {/* Academic / Journal Fields (Shown for TUGAS or BLOG) */}
       {(type === 'TUGAS' || type === 'BLOG') && (
-        <div className="p-6 rounded-2xl bg-[#0a2219]/60 border border-[#1a4d3a] space-y-4">
-          <div className="flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-[#6ee7b7]">
+        <div className="p-6 rounded-2xl bg-[#122621]/60 border border-[#275047] space-y-4">
+          <div className="flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-[#84c2b5]">
             <BookOpen className="w-4 h-4" />
             <span>
               {type === 'BLOG'
@@ -430,7 +430,7 @@ export function ItemForm({ initialData, isEditing = false }: Props) {
 
           <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
             <div>
-              <label className="block text-xs font-medium text-[#a7f3d0] mb-1">
+              <label className="block text-xs font-medium text-[#b5ddd4] mb-1">
                 {type === 'BLOG' ? 'Mata Kuliah Terkait (Opsional)' : 'Mata Kuliah'}
               </label>
               <input
@@ -438,12 +438,12 @@ export function ItemForm({ initialData, isEditing = false }: Props) {
                 value={subject}
                 onChange={(e) => setSubject(e.target.value)}
                 placeholder="Contoh: Sistem Tenaga & Energi Terbarukan"
-                className="w-full px-4 py-2.5 text-sm rounded-xl bg-[#040d0a] border border-[#163a2c] text-[#d1fae5] placeholder-[#4a6f5f] focus:outline-none focus:border-[#10b981]"
+                className="w-full px-4 py-2.5 text-sm rounded-xl bg-[#091311] border border-[#1f3f38] text-[#dceee9] placeholder-[#4b6b63] focus:outline-none focus:border-[#3e8e7e]"
               />
             </div>
 
             <div>
-              <label className="block text-xs font-medium text-[#a7f3d0] mb-1">
+              <label className="block text-xs font-medium text-[#b5ddd4] mb-1">
                 {type === 'BLOG'
                   ? 'Penulis / Penerbit Jurnal / Dosen'
                   : 'Dosen Pengampu'}
@@ -457,12 +457,12 @@ export function ItemForm({ initialData, isEditing = false }: Props) {
                     ? 'Contoh: IEEE Access / R. Pratama et al.'
                     : 'Contoh: Dr. Ir. Budi Santoso, M.Kom.'
                 }
-                className="w-full px-4 py-2.5 text-sm rounded-xl bg-[#040d0a] border border-[#163a2c] text-[#d1fae5] placeholder-[#4a6f5f] focus:outline-none focus:border-[#10b981]"
+                className="w-full px-4 py-2.5 text-sm rounded-xl bg-[#091311] border border-[#1f3f38] text-[#dceee9] placeholder-[#4b6b63] focus:outline-none focus:border-[#3e8e7e]"
               />
             </div>
 
             <div>
-              <label className="block text-xs font-medium text-[#a7f3d0] mb-1">
+              <label className="block text-xs font-medium text-[#b5ddd4] mb-1">
                 {type === 'BLOG' ? 'Tahun / Volume Jurnal' : 'Semester / Periode'}
               </label>
               <input
@@ -474,12 +474,12 @@ export function ItemForm({ initialData, isEditing = false }: Props) {
                     ? 'Contoh: Vol. 12, No. 3 (2025)'
                     : 'Contoh: Semester 4 (Genap 2025/2026)'
                 }
-                className="w-full px-4 py-2.5 text-sm rounded-xl bg-[#040d0a] border border-[#163a2c] text-[#d1fae5] placeholder-[#4a6f5f] focus:outline-none focus:border-[#10b981]"
+                className="w-full px-4 py-2.5 text-sm rounded-xl bg-[#091311] border border-[#1f3f38] text-[#dceee9] placeholder-[#4b6b63] focus:outline-none focus:border-[#3e8e7e]"
               />
             </div>
 
             <div>
-              <label className="block text-xs font-medium text-[#a7f3d0] mb-1">
+              <label className="block text-xs font-medium text-[#b5ddd4] mb-1">
                 Nilai dari Dosen (Opsional)
               </label>
               <input
@@ -487,13 +487,13 @@ export function ItemForm({ initialData, isEditing = false }: Props) {
                 value={grade}
                 onChange={(e) => setGrade(e.target.value)}
                 placeholder="Contoh: A (95) atau Kosongkan"
-                className="w-full px-4 py-2.5 text-sm rounded-xl bg-[#040d0a] border border-[#163a2c] text-[#d1fae5] placeholder-[#4a6f5f] focus:outline-none focus:border-[#10b981]"
+                className="w-full px-4 py-2.5 text-sm rounded-xl bg-[#091311] border border-[#1f3f38] text-[#dceee9] placeholder-[#4b6b63] focus:outline-none focus:border-[#3e8e7e]"
               />
             </div>
           </div>
 
           <div>
-            <label className="block text-xs font-medium text-[#a7f3d0] mb-1">
+            <label className="block text-xs font-medium text-[#b5ddd4] mb-1">
               Feedback / Catatan Dosen (Opsional)
             </label>
             <textarea
@@ -501,40 +501,40 @@ export function ItemForm({ initialData, isEditing = false }: Props) {
               value={lecturerFeedback}
               onChange={(e) => setLecturerFeedback(e.target.value)}
               placeholder="Catatan hasil koreksi dari dosen pengampu..."
-              className="w-full px-4 py-2.5 text-sm rounded-xl bg-[#040d0a] border border-[#163a2c] text-[#d1fae5] placeholder-[#4a6f5f] focus:outline-none focus:border-[#10b981]"
+              className="w-full px-4 py-2.5 text-sm rounded-xl bg-[#091311] border border-[#1f3f38] text-[#dceee9] placeholder-[#4b6b63] focus:outline-none focus:border-[#3e8e7e]"
             />
           </div>
         </div>
       )}
 
       {/* External Links & Document Upload */}
-      <div className="p-6 rounded-2xl bg-[#081712]/80 border border-[#163a2c] space-y-5">
-        <div className="flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-[#a7f3d0]">
-          <LinkIcon className="w-4 h-4 text-[#34d399]" />
+      <div className="p-6 rounded-2xl bg-[#0f1e1b]/80 border border-[#1f3f38] space-y-5">
+        <div className="flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-[#b5ddd4]">
+          <LinkIcon className="w-4 h-4 text-[#5ea898]" />
           <span>Upload Berkas Dokumen & Tautan Lampiran</span>
         </div>
 
         {/* Dedicated Multi-Format Document Upload Zone */}
-        <div className="p-4 rounded-xl bg-[#040d0a] border border-dashed border-[#1f4f3c] space-y-3">
+        <div className="p-4 rounded-xl bg-[#091311] border border-dashed border-[#2c594e] space-y-3">
           <div className="flex flex-wrap items-center justify-between gap-2">
-            <label className="text-xs font-bold text-[#d1fae5] flex items-center gap-2">
-              <FileText className="w-4 h-4 text-[#34d399]" />
+            <label className="text-xs font-bold text-[#dceee9] flex items-center gap-2">
+              <FileText className="w-4 h-4 text-[#5ea898]" />
               <span>
                 Unggah Dokumen (PDF, Word, PPT, Excel, Gambar, Teks/MD)
               </span>
             </label>
-            <span className="text-[11px] text-[#648d7c]">Maksimal 50 MB</span>
+            <span className="text-[11px] text-[#64887f]">Maksimal 50 MB</span>
           </div>
 
           {fileUrl ? (
-            <div className="p-3 rounded-xl bg-[#0b241a] border border-[#10b981]/35 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-3">
+            <div className="p-3 rounded-xl bg-[#142924] border border-[#3e8e7e]/35 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-3">
               <div className="flex items-center gap-2.5 overflow-hidden">
-                <CheckCircle2 className="w-5 h-5 text-[#34d399] shrink-0" />
+                <CheckCircle2 className="w-5 h-5 text-[#5ea898] shrink-0" />
                 <div className="truncate">
-                  <div className="text-xs font-semibold text-[#d1fae5] truncate">
+                  <div className="text-xs font-semibold text-[#dceee9] truncate">
                     {uploadedInfo?.filename || fileUrl.split('/').pop() || 'Dokumen Terlampir'}
                   </div>
-                  <div className="text-[11px] text-[#7ea896] font-mono truncate">
+                  <div className="text-[11px] text-[#7ea39a] font-mono truncate">
                     {fileUrl}
                   </div>
                 </div>
@@ -545,7 +545,7 @@ export function ItemForm({ initialData, isEditing = false }: Props) {
                   href={fileUrl}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="px-2.5 py-1.5 rounded-lg text-xs font-medium bg-[#081712] hover:bg-[#113024] text-[#a7f3d0] border border-[#1a4d3a] flex items-center gap-1 transition"
+                  className="px-2.5 py-1.5 rounded-lg text-xs font-medium bg-[#0f1e1b] hover:bg-[#1a362f] text-[#b5ddd4] border border-[#275047] flex items-center gap-1 transition"
                 >
                   <ExternalLink className="w-3.5 h-3.5" />
                   <span>Cek Berkas</span>
@@ -566,7 +566,7 @@ export function ItemForm({ initialData, isEditing = false }: Props) {
           ) : (
             <div>
               <label
-                className={`flex flex-col items-center justify-center p-6 rounded-xl border border-dashed border-[#1a4d3a] hover:border-[#10b981]/60 bg-[#081712]/70 hover:bg-[#0b2219] cursor-pointer transition ${
+                className={`flex flex-col items-center justify-center p-6 rounded-xl border border-dashed border-[#275047] hover:border-[#3e8e7e]/60 bg-[#0f1e1b]/70 hover:bg-[#132622] cursor-pointer transition ${
                   uploadingFile ? 'opacity-50 pointer-events-none' : ''
                 }`}
               >
@@ -578,19 +578,19 @@ export function ItemForm({ initialData, isEditing = false }: Props) {
                   className="hidden"
                 />
                 {uploadingFile ? (
-                  <div className="flex items-center gap-2 text-[#34d399] text-xs font-medium py-2">
+                  <div className="flex items-center gap-2 text-[#5ea898] text-xs font-medium py-2">
                     <Loader2 className="w-5 h-5 animate-spin" />
                     <span>Sedang mengunggah berkas dokumen ke server...</span>
                   </div>
                 ) : (
                   <div className="flex flex-col items-center text-center gap-1.5 py-1">
-                    <div className="p-2.5 rounded-xl bg-[#0d7a55]/20 text-[#34d399] border border-[#10b981]/30 mb-1">
+                    <div className="p-2.5 rounded-xl bg-[#3e8e7e]/20 text-[#5ea898] border border-[#3e8e7e]/30 mb-1">
                       <Upload className="w-5 h-5" />
                     </div>
-                    <span className="text-xs font-semibold text-[#d1fae5]">
+                    <span className="text-xs font-semibold text-[#dceee9]">
                       Klik di sini untuk memilih berkas dokumen dari laptop / HP
                     </span>
-                    <span className="text-[11px] text-[#7ea896]">
+                    <span className="text-[11px] text-[#7ea39a]">
                       Mendukung PDF, Word (.docx), PowerPoint (.pptx), Excel (.xlsx), Gambar, dan Teks/Markdown
                     </span>
                   </div>
@@ -601,7 +601,7 @@ export function ItemForm({ initialData, isEditing = false }: Props) {
 
           {/* Option to manual URL (e.g. Google Drive) */}
           <div className="pt-2">
-            <label className="block text-[11px] font-medium text-[#7ea896] mb-1">
+            <label className="block text-[11px] font-medium text-[#7ea39a] mb-1">
               Atau masukkan URL Berkas / Link Google Drive / Docs secara manual:
             </label>
             <input
@@ -609,7 +609,7 @@ export function ItemForm({ initialData, isEditing = false }: Props) {
               value={fileUrl}
               onChange={(e) => setFileUrl(e.target.value)}
               placeholder="https://drive.google.com/... atau /uploads/nama-dokumen.docx"
-              className="w-full px-3.5 py-2 text-xs rounded-xl bg-[#05100c] border border-[#163a2c] text-[#d1fae5] placeholder-[#4a6f5f] focus:outline-none focus:border-[#10b981] font-mono"
+              className="w-full px-3.5 py-2 text-xs rounded-xl bg-[#0b1714] border border-[#1f3f38] text-[#dceee9] placeholder-[#4b6b63] focus:outline-none focus:border-[#3e8e7e] font-mono"
             />
           </div>
         </div>
@@ -617,7 +617,7 @@ export function ItemForm({ initialData, isEditing = false }: Props) {
         {/* Demo & Repo Links */}
         <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
           <div>
-            <label className="block text-xs font-medium text-[#86b5a0] mb-1">
+            <label className="block text-xs font-medium text-[#8bb0a7] mb-1">
               {type === 'BLOG'
                 ? 'Link Sumber Jurnal / DOI (Opsional)'
                 : 'Link Live Demo (Opsional)'}
@@ -627,12 +627,12 @@ export function ItemForm({ initialData, isEditing = false }: Props) {
               value={demoUrl}
               onChange={(e) => setDemoUrl(e.target.value)}
               placeholder="https://..."
-              className="w-full px-4 py-2 text-xs rounded-xl bg-[#040d0a] border border-[#163a2c] text-[#d1fae5] placeholder-[#4a6f5f] focus:outline-none focus:border-[#10b981]"
+              className="w-full px-4 py-2 text-xs rounded-xl bg-[#091311] border border-[#1f3f38] text-[#dceee9] placeholder-[#4b6b63] focus:outline-none focus:border-[#3e8e7e]"
             />
           </div>
 
           <div>
-            <label className="block text-xs font-medium text-[#86b5a0] mb-1">
+            <label className="block text-xs font-medium text-[#8bb0a7] mb-1">
               Link Repositori GitHub (Source Code)
             </label>
             <input
@@ -640,13 +640,13 @@ export function ItemForm({ initialData, isEditing = false }: Props) {
               value={repoUrl}
               onChange={(e) => setRepoUrl(e.target.value)}
               placeholder="https://github.com/..."
-              className="w-full px-4 py-2 text-xs rounded-xl bg-[#040d0a] border border-[#163a2c] text-[#d1fae5] placeholder-[#4a6f5f] focus:outline-none focus:border-[#10b981]"
+              className="w-full px-4 py-2 text-xs rounded-xl bg-[#091311] border border-[#1f3f38] text-[#dceee9] placeholder-[#4b6b63] focus:outline-none focus:border-[#3e8e7e]"
             />
           </div>
         </div>
 
         <div>
-          <label className="block text-xs font-medium text-[#86b5a0] mb-1">
+          <label className="block text-xs font-medium text-[#8bb0a7] mb-1">
             {type === 'BLOG'
               ? 'Kata Kunci / Topik (Pisahkan dengan koma)'
               : 'Tech Stack / Topik (Pisahkan dengan koma)'}
@@ -656,20 +656,20 @@ export function ItemForm({ initialData, isEditing = false }: Props) {
             value={techStackInput}
             onChange={(e) => setTechStackInput(e.target.value)}
             placeholder="Next.js, TypeScript, Smart Grid, Resume Jurnal"
-            className="w-full px-4 py-2 text-xs rounded-xl bg-[#040d0a] border border-[#163a2c] text-[#d1fae5] placeholder-[#4a6f5f] focus:outline-none focus:border-[#10b981]"
+            className="w-full px-4 py-2 text-xs rounded-xl bg-[#091311] border border-[#1f3f38] text-[#dceee9] placeholder-[#4b6b63] focus:outline-none focus:border-[#3e8e7e]"
           />
         </div>
       </div>
 
       {/* Full Description Markdown */}
-      <div className="p-6 rounded-2xl bg-[#081712]/80 border border-[#163a2c] space-y-3">
+      <div className="p-6 rounded-2xl bg-[#0f1e1b]/80 border border-[#1f3f38] space-y-3">
         <div className="flex flex-wrap items-center justify-between gap-2">
-          <label className="block text-xs font-bold text-[#a7f3d0]">
+          <label className="block text-xs font-bold text-[#b5ddd4]">
             {type === 'BLOG'
               ? 'Isi Blog / Resume Jurnal Lengkap (Markdown didukung)'
               : 'Deskripsi & Dokumentasi Pengerjaan (Format Markdown didukung)'}
           </label>
-          <span className="text-[11px] text-[#648d7c]">
+          <span className="text-[11px] text-[#64887f]">
             Mendukung ## Heading, &gt; Kutipan, - List, [Link](url), dan ```code
           </span>
         </div>
@@ -678,15 +678,15 @@ export function ItemForm({ initialData, isEditing = false }: Props) {
           value={description}
           onChange={(e) => setDescription(e.target.value)}
           placeholder="Tuliskan isi blog, resume jurnal, atau dokumentasi lengkap di sini..."
-          className="w-full px-4 py-3 text-sm rounded-xl bg-[#040d0a] border border-[#163a2c] text-[#d1fae5] font-mono placeholder-[#4a6f5f] focus:outline-none focus:border-[#10b981] leading-relaxed"
+          className="w-full px-4 py-3 text-sm rounded-xl bg-[#091311] border border-[#1f3f38] text-[#dceee9] font-mono placeholder-[#4b6b63] focus:outline-none focus:border-[#3e8e7e] leading-relaxed"
         />
       </div>
 
       {/* Buttons */}
-      <div className="flex items-center justify-between pt-4 border-t border-[#163a2c]">
+      <div className="flex items-center justify-between pt-4 border-t border-[#1f3f38]">
         <Link
           href="/admin"
-          className="flex items-center gap-1.5 px-4 py-2.5 rounded-xl text-xs font-medium text-[#86b5a0] hover:text-[#d1fae5] bg-[#081712] border border-[#163a2c] transition"
+          className="flex items-center gap-1.5 px-4 py-2.5 rounded-xl text-xs font-medium text-[#8bb0a7] hover:text-[#dceee9] bg-[#0f1e1b] border border-[#1f3f38] transition"
         >
           <ArrowLeft className="w-4 h-4" />
           <span>Batal</span>
@@ -695,7 +695,7 @@ export function ItemForm({ initialData, isEditing = false }: Props) {
         <button
           type="submit"
           disabled={loading}
-          className="flex items-center gap-2 px-6 py-2.5 rounded-xl text-xs font-semibold bg-[#0d7a55] hover:bg-[#109467] text-[#ecfdf5] border border-[#10b981]/30 shadow-lg shadow-[#10b981]/20 transition disabled:opacity-50 cursor-pointer"
+          className="flex items-center gap-2 px-6 py-2.5 rounded-xl text-xs font-semibold bg-[#3e8e7e] hover:bg-[#4aa391] text-[#edf7f5] border border-[#3e8e7e]/30 shadow-lg shadow-[#3e8e7e]/20 transition disabled:opacity-50 cursor-pointer"
         >
           <Save className="w-4 h-4" />
           <span>

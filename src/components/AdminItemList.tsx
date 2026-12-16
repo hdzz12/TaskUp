@@ -81,14 +81,14 @@ export function AdminItemList({ initialItems }: Props) {
     <div className="space-y-4">
       {/* Search & Tabs */}
       <div className="flex flex-col sm:flex-row items-stretch sm:items-center justify-between gap-3">
-        <div className="flex items-center gap-1.5 p-1 bg-[#081712] rounded-xl border border-[#163a2c] overflow-x-auto no-scrollbar">
+        <div className="flex items-center gap-1.5 p-1 bg-[#0f1e1b] rounded-xl border border-[#1f3f38] overflow-x-auto no-scrollbar">
           <button
             type="button"
             onClick={() => setTypeFilter('ALL')}
             className={`px-3 py-1.5 rounded-lg text-xs font-semibold cursor-pointer select-none touch-manipulation whitespace-nowrap transition ${
               typeFilter === 'ALL'
-                ? 'bg-[#0d7a55] text-[#ecfdf5]'
-                : 'text-[#86b5a0] hover:text-[#d1fae5]'
+                ? 'bg-[#3e8e7e] text-[#edf7f5]'
+                : 'text-[#8bb0a7] hover:text-[#dceee9]'
             }`}
           >
             Semua ({items.length})
@@ -98,8 +98,8 @@ export function AdminItemList({ initialItems }: Props) {
             onClick={() => setTypeFilter('TUGAS')}
             className={`px-3 py-1.5 rounded-lg text-xs font-semibold cursor-pointer select-none touch-manipulation whitespace-nowrap transition ${
               typeFilter === 'TUGAS'
-                ? 'bg-[#0d7a55] text-[#ecfdf5]'
-                : 'text-[#86b5a0] hover:text-[#d1fae5]'
+                ? 'bg-[#3e8e7e] text-[#edf7f5]'
+                : 'text-[#8bb0a7] hover:text-[#dceee9]'
             }`}
           >
             Tugas Kuliah ({items.filter((i) => i.type === 'TUGAS').length})
@@ -109,8 +109,8 @@ export function AdminItemList({ initialItems }: Props) {
             onClick={() => setTypeFilter('PORTO')}
             className={`px-3 py-1.5 rounded-lg text-xs font-semibold cursor-pointer select-none touch-manipulation whitespace-nowrap transition ${
               typeFilter === 'PORTO'
-                ? 'bg-[#0d7a55] text-[#ecfdf5]'
-                : 'text-[#86b5a0] hover:text-[#d1fae5]'
+                ? 'bg-[#3e8e7e] text-[#edf7f5]'
+                : 'text-[#8bb0a7] hover:text-[#dceee9]'
             }`}
           >
             Portofolio ({items.filter((i) => i.type === 'PORTO').length})
@@ -120,8 +120,8 @@ export function AdminItemList({ initialItems }: Props) {
             onClick={() => setTypeFilter('BLOG')}
             className={`px-3 py-1.5 rounded-lg text-xs font-semibold cursor-pointer select-none touch-manipulation whitespace-nowrap transition ${
               typeFilter === 'BLOG'
-                ? 'bg-[#0d7a55] text-[#ecfdf5]'
-                : 'text-[#86b5a0] hover:text-[#d1fae5]'
+                ? 'bg-[#3e8e7e] text-[#edf7f5]'
+                : 'text-[#8bb0a7] hover:text-[#dceee9]'
             }`}
           >
             Blog & Jurnal ({items.filter((i) => i.type === 'BLOG').length})
@@ -129,22 +129,22 @@ export function AdminItemList({ initialItems }: Props) {
         </div>
 
         <div className="relative flex-1 max-w-xs">
-          <Search className="absolute left-3 top-1/2 -translate-y-1/2 w-3.5 h-3.5 text-[#648d7c]" />
+          <Search className="absolute left-3 top-1/2 -translate-y-1/2 w-3.5 h-3.5 text-[#64887f]" />
           <input
             type="text"
             value={search}
             onChange={(e) => setSearch(e.target.value)}
             placeholder="Cari item di admin..."
-            className="w-full pl-9 pr-3 py-1.5 text-xs rounded-xl bg-[#081712] border border-[#163a2c] text-[#d1fae5] placeholder-[#4a6f5f] focus:outline-none focus:border-[#10b981]"
+            className="w-full pl-9 pr-3 py-1.5 text-xs rounded-xl bg-[#0f1e1b] border border-[#1f3f38] text-[#dceee9] placeholder-[#4b6b63] focus:outline-none focus:border-[#3e8e7e]"
           />
         </div>
       </div>
 
       {/* Table / List */}
-      <div className="rounded-2xl border border-[#163a2c] bg-[#081712]/80 overflow-hidden shadow-lg">
+      <div className="rounded-2xl border border-[#1f3f38] bg-[#0f1e1b]/80 overflow-hidden shadow-lg">
         <div className="overflow-x-auto">
           <table className="w-full text-left text-xs">
-            <thead className="bg-[#05100c] text-[#6ee7b7] border-b border-[#163a2c]">
+            <thead className="bg-[#0b1714] text-[#84c2b5] border-b border-[#1f3f38]">
               <tr>
                 <th className="px-4 py-3 font-semibold">Tipe & Judul</th>
                 <th className="px-4 py-3 font-semibold">Mata Kuliah / Sumber</th>
@@ -153,13 +153,13 @@ export function AdminItemList({ initialItems }: Props) {
                 <th className="px-4 py-3 font-semibold text-right">Aksi</th>
               </tr>
             </thead>
-            <tbody className="divide-y divide-[#122e22]">
+            <tbody className="divide-y divide-[#19322c]">
               {filtered.map((item) => (
-                <tr key={item.id} className="hover:bg-[#0c241b]/60 transition">
+                <tr key={item.id} className="hover:bg-[#152a25]/60 transition">
                   {/* Tipe & Judul */}
                   <td className="px-4 py-3 max-w-xs">
                     <div className="flex items-center gap-2 mb-1">
-                      <span className="inline-flex items-center gap-1 px-2 py-0.5 rounded text-[10px] font-semibold bg-[#10b981]/10 text-[#6ee7b7] border border-[#10b981]/25">
+                      <span className="inline-flex items-center gap-1 px-2 py-0.5 rounded text-[10px] font-semibold bg-[#3e8e7e]/10 text-[#84c2b5] border border-[#3e8e7e]/25">
                         {item.type === 'TUGAS' ? (
                           <GraduationCap className="w-3 h-3" />
                         ) : item.type === 'BLOG' ? (
@@ -173,11 +173,11 @@ export function AdminItemList({ initialItems }: Props) {
                           ? 'Blog/Jurnal'
                           : 'Porto'}
                       </span>
-                      <span className="text-[11px] text-[#648d7c]">{item.category}</span>
+                      <span className="text-[11px] text-[#64887f]">{item.category}</span>
                     </div>
                     <Link
                       href={`/tugas/${item.slug}`}
-                      className="font-semibold text-[#d1fae5] hover:text-[#34d399] line-clamp-1 flex items-center gap-1 group"
+                      className="font-semibold text-[#dceee9] hover:text-[#5ea898] line-clamp-1 flex items-center gap-1 group"
                     >
                       <span>{item.title}</span>
                       <ExternalLink className="w-3 h-3 opacity-0 group-hover:opacity-100 transition shrink-0" />
@@ -185,16 +185,16 @@ export function AdminItemList({ initialItems }: Props) {
                   </td>
 
                   {/* Mata Kuliah / Dosen / Jurnal */}
-                  <td className="px-4 py-3 text-[#a7f3d0]">
+                  <td className="px-4 py-3 text-[#b5ddd4]">
                     {item.type === 'TUGAS' || item.type === 'BLOG' ? (
                       <div>
-                        <div className="font-medium text-[#d1fae5]">{item.subject || '-'}</div>
-                        <div className="text-[11px] text-[#648d7c]">
+                        <div className="font-medium text-[#dceee9]">{item.subject || '-'}</div>
+                        <div className="text-[11px] text-[#64887f]">
                           {item.lecturer || (item.type === 'BLOG' ? 'Artikel Mandiri' : 'Belum diisi')}
                         </div>
                       </div>
                     ) : (
-                      <span className="text-[#648d7c] italic">Proyek Mandiri</span>
+                      <span className="text-[#64887f] italic">Proyek Mandiri</span>
                     )}
                   </td>
 
@@ -204,7 +204,7 @@ export function AdminItemList({ initialItems }: Props) {
                       value={item.status}
                       disabled={updatingId === item.id}
                       onChange={(e) => handleStatusChange(item.id, e.target.value as AssignmentStatus)}
-                      className="px-2 py-1 rounded-lg bg-[#040d0a] border border-[#1a4d3a] text-xs text-[#d1fae5] focus:outline-none focus:border-[#10b981] cursor-pointer"
+                      className="px-2 py-1 rounded-lg bg-[#091311] border border-[#275047] text-xs text-[#dceee9] focus:outline-none focus:border-[#3e8e7e] cursor-pointer"
                     >
                       <option value="SIAP_DICEK">Siap Dicek</option>
                       <option value="REVISI">Perlu Revisi</option>
@@ -216,12 +216,12 @@ export function AdminItemList({ initialItems }: Props) {
                   {/* Nilai */}
                   <td className="px-4 py-3">
                     {item.grade ? (
-                      <span className="inline-flex items-center gap-1 px-2 py-0.5 rounded text-[11px] font-semibold bg-[#10b981]/15 text-[#6ee7b7] border border-[#10b981]/25">
+                      <span className="inline-flex items-center gap-1 px-2 py-0.5 rounded text-[11px] font-semibold bg-[#3e8e7e]/15 text-[#84c2b5] border border-[#3e8e7e]/25">
                         <Award className="w-3 h-3" />
                         {item.grade}
                       </span>
                     ) : (
-                      <span className="text-[#4a6f5f]">-</span>
+                      <span className="text-[#4b6b63]">-</span>
                     )}
                   </td>
 
@@ -230,7 +230,7 @@ export function AdminItemList({ initialItems }: Props) {
                     <div className="flex items-center justify-end gap-2">
                       <Link
                         href={`/admin/edit/${item.id}`}
-                        className="p-1.5 rounded-lg bg-[#0c241b] hover:bg-[#13382a] text-[#6ee7b7] hover:text-[#ecfdf5] border border-[#163a2c] transition"
+                        className="p-1.5 rounded-lg bg-[#152a25] hover:bg-[#1d4038] text-[#84c2b5] hover:text-[#edf7f5] border border-[#1f3f38] transition"
                         title="Edit Data"
                       >
                         <Edit3 className="w-3.5 h-3.5" />
@@ -252,7 +252,7 @@ export function AdminItemList({ initialItems }: Props) {
 
               {filtered.length === 0 && (
                 <tr>
-                  <td colSpan={5} className="py-8 text-center text-[#648d7c]">
+                  <td colSpan={5} className="py-8 text-center text-[#64887f]">
                     Tidak ada item yang ditemukan.
                   </td>
                 </tr>

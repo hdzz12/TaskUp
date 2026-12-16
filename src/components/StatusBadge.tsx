@@ -14,7 +14,7 @@ export function StatusBadge({ status, size = 'sm' }: Props) {
     case 'SIAP_DICEK':
       return (
         <span
-          className={`inline-flex items-center gap-1.5 rounded-full font-medium bg-[#10b981]/15 text-[#6ee7b7] border border-[#10b981]/30 ${sizeClasses}`}
+          className={`inline-flex items-center gap-1.5 rounded-full font-medium bg-[#3e8e7e]/15 text-[#84c2b5] border border-[#3e8e7e]/30 ${sizeClasses}`}
         >
           <Clock className="w-3.5 h-3.5" />
           Siap Dicek Dosen
@@ -32,9 +32,9 @@ export function StatusBadge({ status, size = 'sm' }: Props) {
     case 'SELESAI':
       return (
         <span
-          className={`inline-flex items-center gap-1.5 rounded-full font-medium bg-[#0d7a55]/25 text-[#a7f3d0] border border-[#10b981]/35 ${sizeClasses}`}
+          className={`inline-flex items-center gap-1.5 rounded-full font-medium bg-[#3e8e7e]/25 text-[#b5ddd4] border border-[#3e8e7e]/35 ${sizeClasses}`}
         >
-          <CheckCircle2 className="w-3.5 h-3.5 text-[#34d399]" />
+          <CheckCircle2 className="w-3.5 h-3.5 text-[#5ea898]" />
           Selesai / Terbit
         </span>
       );
@@ -42,7 +42,7 @@ export function StatusBadge({ status, size = 'sm' }: Props) {
     default:
       return (
         <span
-          className={`inline-flex items-center gap-1.5 rounded-full font-medium bg-[#0b2219] text-[#7ea896] border border-[#1a4736] ${sizeClasses}`}
+          className={`inline-flex items-center gap-1.5 rounded-full font-medium bg-[#132622] text-[#7ea39a] border border-[#254941] ${sizeClasses}`}
         >
           <FileEdit className="w-3.5 h-3.5" />
           Draft Pengerjaan

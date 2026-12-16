@@ -23,12 +23,12 @@ export default async function HomePage({
   };
 
   return (
-    <div className="min-h-screen flex flex-col bg-[var(--background)] text-[#d8efe4]">
+    <div className="min-h-screen flex flex-col bg-[var(--background)] text-[#d5ebe6]">
       <main className="flex-1 max-w-7xl w-full mx-auto px-4 sm:px-6 lg:px-8 pt-8 pb-20 space-y-12">
         <HeroSection stats={stats} />
         <Suspense
           fallback={
-            <div className="text-center py-12 text-[#648d7c] text-xs">
+            <div className="text-center py-12 text-[#64887f] text-xs">
               Memuat katalog karya...
             </div>
           }

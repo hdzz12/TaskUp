@@ -18,7 +18,7 @@ export function MarkdownViewer({ content }: Props) {
         elements.push(
           <pre
             key={`code-${i}`}
-            className="my-4 p-4 rounded-xl bg-[#040d0a] border border-[#163a2c] text-[#a7f3d0] font-mono text-xs overflow-x-auto leading-relaxed"
+            className="my-4 p-4 rounded-xl bg-[#091311] border border-[#1f3f38] text-[#b5ddd4] font-mono text-xs overflow-x-auto leading-relaxed"
           >
             <code>{codeBuffer.join('\n')}</code>
           </pre>
@@ -37,44 +37,44 @@ export function MarkdownViewer({ content }: Props) {
     }
 
     if (line.trim() === '---' || line.trim() === '***') {
-      elements.push(<hr key={i} className="my-6 border-[#163a2c]" />);
+      elements.push(<hr key={i} className="my-6 border-[#1f3f38]" />);
     } else if (line.startsWith('> ')) {
       elements.push(
         <blockquote
           key={i}
-          className="my-4 pl-4 py-2 pr-3 border-l-4 border-[#10b981] bg-[#0b2219]/70 rounded-r-xl text-sm text-[#b7e4d0] italic leading-relaxed"
+          className="my-4 pl-4 py-2 pr-3 border-l-4 border-[#3e8e7e] bg-[#132622]/70 rounded-r-xl text-sm text-[#bcddd5] italic leading-relaxed"
         >
           {renderFormattedText(line.slice(2))}
         </blockquote>
       );
     } else if (line.startsWith('### ')) {
       elements.push(
-        <h3 key={i} className="text-lg font-bold text-[#6ee7b7] mt-6 mb-2">
+        <h3 key={i} className="text-lg font-bold text-[#84c2b5] mt-6 mb-2">
           {renderFormattedText(line.replace('### ', ''))}
         </h3>
       );
     } else if (line.startsWith('## ')) {
       elements.push(
-        <h2 key={i} className="text-xl font-bold text-[#a7f3d0] mt-8 mb-3 pb-2 border-b border-[#163a2c]">
+        <h2 key={i} className="text-xl font-bold text-[#b5ddd4] mt-8 mb-3 pb-2 border-b border-[#1f3f38]">
           {renderFormattedText(line.replace('## ', ''))}
         </h2>
       );
     } else if (line.startsWith('# ')) {
       elements.push(
-        <h1 key={i} className="text-2xl font-extrabold text-[#d1fae5] mt-8 mb-4">
+        <h1 key={i} className="text-2xl font-extrabold text-[#dceee9] mt-8 mb-4">
           {renderFormattedText(line.replace('# ', ''))}
         </h1>
       );
     } else if (line.startsWith('- ') || line.startsWith('* ')) {
       elements.push(
-        <li key={i} className="text-sm text-[#b7dfd0] ml-4 list-disc list-inside my-1 leading-relaxed">
+        <li key={i} className="text-sm text-[#bad8d1] ml-4 list-disc list-inside my-1 leading-relaxed">
           {renderFormattedText(line.slice(2))}
         </li>
       );
     } else if (/^\d+\.\s/.test(line)) {
       const text = line.replace(/^\d+\.\s/, '');
       elements.push(
-        <li key={i} className="text-sm text-[#b7dfd0] ml-4 list-decimal list-inside my-1 leading-relaxed">
+        <li key={i} className="text-sm text-[#bad8d1] ml-4 list-decimal list-inside my-1 leading-relaxed">
           {renderFormattedText(text)}
         </li>
       );
@@ -82,7 +82,7 @@ export function MarkdownViewer({ content }: Props) {
       elements.push(<div key={i} className="h-3" />);
     } else {
       elements.push(
-        <p key={i} className="text-sm sm:text-base text-[#c3e6d6] leading-relaxed my-2">
+        <p key={i} className="text-sm sm:text-base text-[#c5dfd9] leading-relaxed my-2">
           {renderFormattedText(line)}
         </p>
       );
@@ -104,7 +104,7 @@ function renderFormattedText(text: string): React.ReactNode {
           href={linkMatch[2]}
           target="_blank"
           rel="noopener noreferrer"
-          className="text-[#34d399] hover:text-[#6ee7b7] underline underline-offset-2 font-medium"
+          className="text-[#5ea898] hover:text-[#84c2b5] underline underline-offset-2 font-medium"
         >
           {linkMatch[1]}
         </a>
@@ -112,7 +112,7 @@ function renderFormattedText(text: string): React.ReactNode {
     }
     if (part.startsWith('**') && part.endsWith('**')) {
       return (
-        <strong key={index} className="font-semibold text-[#d1fae5]">
+        <strong key={index} className="font-semibold text-[#dceee9]">
           {part.slice(2, -2)}
         </strong>
       );
@@ -121,7 +121,7 @@ function renderFormattedText(text: string): React.ReactNode {
       return (
         <code
           key={index}
-          className="px-1.5 py-0.5 rounded text-xs font-mono bg-[#0b241a] text-[#6ee7b7] border border-[#194a36]"
+          className="px-1.5 py-0.5 rounded text-xs font-mono bg-[#142924] text-[#84c2b5] border border-[#254c43]"
         >
           {part.slice(1, -1)}
         </code>
@@ -129,7 +129,7 @@ function renderFormattedText(text: string): React.ReactNode {
     }
     if (part.startsWith('*') && part.endsWith('*')) {
       return (
-        <em key={index} className="italic text-[#a7f3d0]">
+        <em key={index} className="italic text-[#b5ddd4]">
           {part.slice(1, -1)}
         </em>
       );

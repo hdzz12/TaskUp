@@ -51,7 +51,7 @@ export default async function TugasDetailPage({ params }: Props) {
   }
 
   return (
-    <div className="min-h-screen flex flex-col bg-[var(--background)] text-[#d8efe4]">
+    <div className="min-h-screen flex flex-col bg-[var(--background)] text-[#d5ebe6]">
       <Navbar />
 
       <main className="flex-1 max-w-4xl w-full mx-auto px-4 sm:px-6 lg:px-8 py-10">
@@ -59,7 +59,7 @@ export default async function TugasDetailPage({ params }: Props) {
         <div className="flex items-center justify-between mb-8">
           <Link
             href="/"
-            className="inline-flex items-center gap-2 text-xs font-medium text-[#86b5a0] hover:text-[#d1fae5] transition"
+            className="inline-flex items-center gap-2 text-xs font-medium text-[#8bb0a7] hover:text-[#dceee9] transition"
           >
             <ArrowLeft className="w-4 h-4" />
             <span>Kembali ke Beranda</span>
@@ -68,7 +68,7 @@ export default async function TugasDetailPage({ params }: Props) {
           {isAdmin && (
             <Link
               href={`/admin/edit/${item.id}`}
-              className="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-lg text-xs font-semibold bg-[#0d7a55] hover:bg-[#109467] text-[#ecfdf5] border border-[#10b981]/30 shadow-md shadow-[#10b981]/15 transition"
+              className="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-lg text-xs font-semibold bg-[#3e8e7e] hover:bg-[#4aa391] text-[#edf7f5] border border-[#3e8e7e]/30 shadow-md shadow-[#3e8e7e]/15 transition"
             >
               <Edit className="w-3.5 h-3.5" />
               <span>Edit Data (Admin)</span>
@@ -79,7 +79,7 @@ export default async function TugasDetailPage({ params }: Props) {
         {/* Header / Badges */}
         <div className="space-y-4">
           <div className="flex flex-wrap items-center gap-2.5">
-            <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-lg text-xs font-bold bg-[#10b981]/15 text-[#6ee7b7] border border-[#10b981]/30">
+            <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-lg text-xs font-bold bg-[#3e8e7e]/15 text-[#84c2b5] border border-[#3e8e7e]/30">
               {isTugas ? (
                 <>
                   <GraduationCap className="w-4 h-4" />
@@ -98,12 +98,12 @@ export default async function TugasDetailPage({ params }: Props) {
               )}
             </span>
 
-            <span className="px-3 py-1 rounded-lg text-xs font-medium bg-[#081712] border border-[#163a2c] text-[#a7f3d0]">
+            <span className="px-3 py-1 rounded-lg text-xs font-medium bg-[#0f1e1b] border border-[#1f3f38] text-[#b5ddd4]">
               {item.category}
             </span>
 
             {isBlog ? (
-              <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-lg text-xs font-medium bg-[#0b241a] border border-[#194a36] text-[#6ee7b7]">
+              <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-lg text-xs font-medium bg-[#142924] border border-[#254c43] text-[#84c2b5]">
                 <Clock3 className="w-3.5 h-3.5" />
                 Estimasi {readMinutes} menit baca
               </span>
@@ -112,33 +112,33 @@ export default async function TugasDetailPage({ params }: Props) {
             )}
 
             {item.grade && (
-              <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-lg text-xs font-bold bg-[#0d7a55]/25 text-[#a7f3d0] border border-[#10b981]/35">
-                <Award className="w-4 h-4 text-[#34d399]" />
+              <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-lg text-xs font-bold bg-[#3e8e7e]/25 text-[#b5ddd4] border border-[#3e8e7e]/35">
+                <Award className="w-4 h-4 text-[#5ea898]" />
                 Nilai: {item.grade}
               </span>
             )}
           </div>
 
-          <h1 className="text-3xl sm:text-4xl font-extrabold tracking-tight text-[#d1fae5] leading-tight">
+          <h1 className="text-3xl sm:text-4xl font-extrabold tracking-tight text-[#dceee9] leading-tight">
             {item.title}
           </h1>
 
           {item.summary && (
-            <p className="text-sm sm:text-base text-[#86b5a0] leading-relaxed">
+            <p className="text-sm sm:text-base text-[#8bb0a7] leading-relaxed">
               {item.summary}
             </p>
           )}
 
-          <div className="flex flex-wrap items-center gap-4 text-xs text-[#7ea896] pt-1">
+          <div className="flex flex-wrap items-center gap-4 text-xs text-[#7ea39a] pt-1">
             <span className="flex items-center gap-1.5">
-              <Calendar className="w-3.5 h-3.5 text-[#34d399]" />
+              <Calendar className="w-3.5 h-3.5 text-[#5ea898]" />
               Diunggah:{' '}
               {new Date(item.createdAt).toLocaleDateString('id-ID', { dateStyle: 'long' })}
             </span>
             {item.semester && (
               <span>
                 • {isBlog ? 'Edisi / Tahun:' : 'Periode:'}{' '}
-                <strong className="text-[#a7f3d0]">{item.semester}</strong>
+                <strong className="text-[#b5ddd4]">{item.semester}</strong>
               </span>
             )}
           </div>
@@ -146,12 +146,12 @@ export default async function TugasDetailPage({ params }: Props) {
 
         {/* Academic / Journal Verification Card */}
         {(isTugas || isBlog) && (item.subject || item.lecturer || item.lecturerFeedback) && (
-          <div className="mt-8 p-6 rounded-2xl bg-gradient-to-br from-[#0a1f18] via-[#081712] to-[#05100c] border border-[#163a2c] shadow-xl space-y-4">
-            <div className="flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-[#6ee7b7] pb-3 border-b border-[#143528]">
+          <div className="mt-8 p-6 rounded-2xl bg-gradient-to-br from-[#122420] via-[#0f1e1b] to-[#0b1714] border border-[#1f3f38] shadow-xl space-y-4">
+            <div className="flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-[#84c2b5] pb-3 border-b border-[#1b3831]">
               {isBlog ? (
-                <BookOpenText className="w-4 h-4 text-[#34d399]" />
+                <BookOpenText className="w-4 h-4 text-[#5ea898]" />
               ) : (
-                <GraduationCap className="w-4 h-4 text-[#34d399]" />
+                <GraduationCap className="w-4 h-4 text-[#5ea898]" />
               )}
               <span>
                 {isBlog
@@ -162,25 +162,25 @@ export default async function TugasDetailPage({ params }: Props) {
 
             {(item.subject || item.lecturer) && (
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 text-sm">
-                <div className="flex items-start gap-3 p-3 rounded-xl bg-[#040d0a] border border-[#143528]">
-                  <BookOpen className="w-4 h-4 text-[#34d399] mt-0.5 shrink-0" />
+                <div className="flex items-start gap-3 p-3 rounded-xl bg-[#091311] border border-[#1b3831]">
+                  <BookOpen className="w-4 h-4 text-[#5ea898] mt-0.5 shrink-0" />
                   <div>
-                    <div className="text-xs text-[#7ea896]">
+                    <div className="text-xs text-[#7ea39a]">
                       {isBlog ? 'Mata Kuliah Terkait' : 'Mata Kuliah'}
                     </div>
-                    <div className="font-semibold text-[#d1fae5] mt-0.5">
+                    <div className="font-semibold text-[#dceee9] mt-0.5">
                       {item.subject || '-'}
                     </div>
                   </div>
                 </div>
 
-                <div className="flex items-start gap-3 p-3 rounded-xl bg-[#040d0a] border border-[#143528]">
-                  <UserCheck className="w-4 h-4 text-[#34d399] mt-0.5 shrink-0" />
+                <div className="flex items-start gap-3 p-3 rounded-xl bg-[#091311] border border-[#1b3831]">
+                  <UserCheck className="w-4 h-4 text-[#5ea898] mt-0.5 shrink-0" />
                   <div>
-                    <div className="text-xs text-[#7ea896]">
+                    <div className="text-xs text-[#7ea39a]">
                       {isBlog ? 'Penulis / Sumber Jurnal' : 'Dosen Pengampu'}
                     </div>
-                    <div className="font-semibold text-[#d1fae5] mt-0.5">
+                    <div className="font-semibold text-[#dceee9] mt-0.5">
                       {item.lecturer || '-'}
                     </div>
                   </div>
@@ -190,12 +190,12 @@ export default async function TugasDetailPage({ params }: Props) {
 
             {/* Lecturer Feedback / Review note */}
             {item.lecturerFeedback && (
-              <div className="p-4 rounded-xl bg-[#0b241a]/70 border border-[#10b981]/25 space-y-1.5">
-                <div className="flex items-center gap-2 text-xs font-semibold text-[#6ee7b7]">
+              <div className="p-4 rounded-xl bg-[#142924]/70 border border-[#3e8e7e]/25 space-y-1.5">
+                <div className="flex items-center gap-2 text-xs font-semibold text-[#84c2b5]">
                   <MessageSquareQuote className="w-4 h-4" />
                   <span>Catatan & Umpan Balik Dosen:</span>
                 </div>
-                <p className="text-xs sm:text-sm text-[#c3e6d6] leading-relaxed italic">
+                <p className="text-xs sm:text-sm text-[#c5dfd9] leading-relaxed italic">
                   &ldquo;{item.lecturerFeedback}&rdquo;
                 </p>
               </div>
@@ -204,13 +204,13 @@ export default async function TugasDetailPage({ params }: Props) {
         )}
 
         {/* Primary Action Buttons Bar */}
-        <div className="mt-8 p-4 rounded-2xl bg-[#081712]/70 border border-[#163a2c] flex flex-wrap items-center gap-3">
+        <div className="mt-8 p-4 rounded-2xl bg-[#0f1e1b]/70 border border-[#1f3f38] flex flex-wrap items-center gap-3">
           {item.demoUrl && (
             <a
               href={item.demoUrl}
               target="_blank"
               rel="noopener noreferrer"
-              className="flex items-center gap-2 px-5 py-2.5 rounded-xl text-xs font-semibold bg-[#0d7a55] hover:bg-[#109467] text-[#ecfdf5] border border-[#10b981]/30 shadow-lg shadow-[#10b981]/15 transition"
+              className="flex items-center gap-2 px-5 py-2.5 rounded-xl text-xs font-semibold bg-[#3e8e7e] hover:bg-[#4aa391] text-[#edf7f5] border border-[#3e8e7e]/30 shadow-lg shadow-[#3e8e7e]/15 transition"
             >
               <ExternalLink className="w-4 h-4" />
               <span>{isBlog ? 'Buka Sumber Jurnal / DOI' : 'Buka Demo / Live Preview'}</span>
@@ -222,7 +222,7 @@ export default async function TugasDetailPage({ params }: Props) {
               href={item.repoUrl}
               target="_blank"
               rel="noopener noreferrer"
-              className="flex items-center gap-2 px-5 py-2.5 rounded-xl text-xs font-semibold bg-[#0c241b] hover:bg-[#13382a] text-[#d1fae5] border border-[#1a4d3a] transition"
+              className="flex items-center gap-2 px-5 py-2.5 rounded-xl text-xs font-semibold bg-[#152a25] hover:bg-[#1d4038] text-[#dceee9] border border-[#275047] transition"
             >
               <GithubIcon className="w-4 h-4" />
               <span>Repositori GitHub (Source Code)</span>
@@ -234,15 +234,15 @@ export default async function TugasDetailPage({ params }: Props) {
               href={item.fileUrl}
               target="_blank"
               rel="noopener noreferrer"
-              className="flex items-center gap-2 px-5 py-2.5 rounded-xl text-xs font-semibold bg-[#0c241b] hover:bg-[#13382a] text-[#a7f3d0] border border-[#1a4d3a] transition"
+              className="flex items-center gap-2 px-5 py-2.5 rounded-xl text-xs font-semibold bg-[#152a25] hover:bg-[#1d4038] text-[#b5ddd4] border border-[#275047] transition"
             >
-              <FileText className="w-4 h-4 text-[#34d399]" />
+              <FileText className="w-4 h-4 text-[#5ea898]" />
               <span>Buka Dokumen Lampiran</span>
             </a>
           )}
 
           {!item.demoUrl && !item.repoUrl && !item.fileUrl && (
-            <span className="text-xs text-[#648d7c] italic">
+            <span className="text-xs text-[#64887f] italic">
               {isBlog
                 ? 'Artikel resume ditulis langsung di bawah ini.'
                 : 'Tidak ada tautan berkas eksternal untuk tugas ini.'}
@@ -260,15 +260,15 @@ export default async function TugasDetailPage({ params }: Props) {
         {/* Tech Stack / Keywords */}
         {tags.length > 0 && (
           <div className="mt-8">
-            <h4 className="text-xs font-semibold uppercase tracking-wider text-[#86b5a0] flex items-center gap-2 mb-3">
-              <Tag className="w-3.5 h-3.5 text-[#34d399]" />
+            <h4 className="text-xs font-semibold uppercase tracking-wider text-[#8bb0a7] flex items-center gap-2 mb-3">
+              <Tag className="w-3.5 h-3.5 text-[#5ea898]" />
               <span>{isBlog ? 'Topik & Kata Kunci' : 'Teknologi & Alat yang Digunakan'}</span>
             </h4>
             <div className="flex flex-wrap gap-2">
               {tags.map((tag, idx) => (
                 <span
                   key={idx}
-                  className="px-3 py-1 rounded-lg text-xs font-mono font-medium bg-[#081712] border border-[#163a2c] text-[#6ee7b7]"
+                  className="px-3 py-1 rounded-lg text-xs font-mono font-medium bg-[#0f1e1b] border border-[#1f3f38] text-[#84c2b5]"
                 >
                   {tag}
                 </span>
@@ -278,11 +278,11 @@ export default async function TugasDetailPage({ params }: Props) {
         )}
 
         {/* Full Markdown Description / Article Body */}
-        <div className="mt-10 pt-8 border-t border-[#143528]">
-          <h2 className="text-lg font-bold text-[#a7f3d0] mb-4">
+        <div className="mt-10 pt-8 border-t border-[#1b3831]">
+          <h2 className="text-lg font-bold text-[#b5ddd4] mb-4">
             {isBlog ? 'Isi Artikel & Resume Jurnal' : 'Deskripsi & Dokumentasi Pengerjaan'}
           </h2>
-          <div className="p-6 sm:p-8 rounded-2xl bg-[#081712]/60 border border-[#163a2c]">
+          <div className="p-6 sm:p-8 rounded-2xl bg-[#0f1e1b]/60 border border-[#1f3f38]">
             <MarkdownViewer content={item.description} />
           </div>
         </div>

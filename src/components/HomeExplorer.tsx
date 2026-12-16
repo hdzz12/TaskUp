@@ -103,21 +103,21 @@ export function HomeExplorer({ initialItems, isAdmin, defaultType }: Props) {
   return (
     <section id="karya" className="space-y-8 scroll-mt-24">
       {/* Search & Navigation Bar */}
-      <div className="flex flex-col lg:flex-row items-stretch lg:items-center justify-between gap-4 p-4 rounded-2xl bg-[#081712]/85 border border-[#163a2c] backdrop-blur-md shadow-lg shadow-black/25">
+      <div className="flex flex-col lg:flex-row items-stretch lg:items-center justify-between gap-4 p-4 rounded-2xl bg-[#0f1e1b]/85 border border-[#1f3f38] backdrop-blur-md shadow-lg shadow-black/25">
         {/* Type Tabs */}
-        <div className="flex items-center gap-1.5 p-1 bg-[#040d0a] rounded-xl border border-[#143528] overflow-x-auto no-scrollbar">
+        <div className="flex items-center gap-1.5 p-1 bg-[#091311] rounded-xl border border-[#1b3831] overflow-x-auto no-scrollbar">
           <button
             type="button"
             onClick={() => handleTypeSelect('ALL')}
             className={`flex items-center gap-2 px-3.5 py-2 rounded-lg text-xs font-semibold whitespace-nowrap cursor-pointer select-none touch-manipulation transition-all duration-200 ${
               selectedType === 'ALL'
-                ? 'bg-gradient-to-r from-[#0d7a55] to-[#109467] text-[#ecfdf5] shadow-md shadow-[#10b981]/20'
-                : 'text-[#86b5a0] hover:text-[#d1fae5] hover:bg-[#0c241b]'
+                ? 'bg-gradient-to-r from-[#3e8e7e] to-[#4aa391] text-[#edf7f5] shadow-md shadow-[#3e8e7e]/20'
+                : 'text-[#8bb0a7] hover:text-[#dceee9] hover:bg-[#152a25]'
             }`}
           >
             <Layers className="w-3.5 h-3.5" />
             <span>Semua</span>
-            <span className="px-1.5 py-0.2 rounded-full text-[10px] bg-black/25 text-[#d1fae5]">
+            <span className="px-1.5 py-0.2 rounded-full text-[10px] bg-black/25 text-[#dceee9]">
               {initialItems.length}
             </span>
           </button>
@@ -127,18 +127,18 @@ export function HomeExplorer({ initialItems, isAdmin, defaultType }: Props) {
             onClick={() => handleTypeSelect('TUGAS')}
             className={`flex items-center gap-2 px-3.5 py-2 rounded-lg text-xs font-semibold whitespace-nowrap cursor-pointer select-none touch-manipulation transition-all duration-200 ${
               selectedType === 'TUGAS'
-                ? 'bg-[#0d7a55] text-[#ecfdf5] shadow-md shadow-[#10b981]/20'
-                : 'text-[#86b5a0] hover:text-[#d1fae5] hover:bg-[#0c241b]'
+                ? 'bg-[#3e8e7e] text-[#edf7f5] shadow-md shadow-[#3e8e7e]/20'
+                : 'text-[#8bb0a7] hover:text-[#dceee9] hover:bg-[#152a25]'
             }`}
           >
             <GraduationCap className="w-3.5 h-3.5" />
             <span>Tugas Kuliah</span>
-            <span className="px-1.5 py-0.2 rounded-full text-[10px] bg-black/25 text-[#d1fae5]">
+            <span className="px-1.5 py-0.2 rounded-full text-[10px] bg-black/25 text-[#dceee9]">
               {totalTugas}
             </span>
             {readyTugas > 0 && (
               <span
-                className="w-2 h-2 rounded-full bg-[#34d399] animate-pulse"
+                className="w-2 h-2 rounded-full bg-[#5ea898] animate-pulse"
                 title="Ada tugas siap dicek"
               />
             )}
@@ -149,13 +149,13 @@ export function HomeExplorer({ initialItems, isAdmin, defaultType }: Props) {
             onClick={() => handleTypeSelect('PORTO')}
             className={`flex items-center gap-2 px-3.5 py-2 rounded-lg text-xs font-semibold whitespace-nowrap cursor-pointer select-none touch-manipulation transition-all duration-200 ${
               selectedType === 'PORTO'
-                ? 'bg-[#0b6848] text-[#ecfdf5] shadow-md shadow-[#10b981]/20'
-                : 'text-[#86b5a0] hover:text-[#d1fae5] hover:bg-[#0c241b]'
+                ? 'bg-[#357a6c] text-[#edf7f5] shadow-md shadow-[#3e8e7e]/20'
+                : 'text-[#8bb0a7] hover:text-[#dceee9] hover:bg-[#152a25]'
             }`}
           >
             <FolderGit2 className="w-3.5 h-3.5" />
             <span>Portofolio</span>
-            <span className="px-1.5 py-0.2 rounded-full text-[10px] bg-black/25 text-[#d1fae5]">
+            <span className="px-1.5 py-0.2 rounded-full text-[10px] bg-black/25 text-[#dceee9]">
               {totalPorto}
             </span>
           </button>
@@ -165,13 +165,13 @@ export function HomeExplorer({ initialItems, isAdmin, defaultType }: Props) {
             onClick={() => handleTypeSelect('BLOG')}
             className={`flex items-center gap-2 px-3.5 py-2 rounded-lg text-xs font-semibold whitespace-nowrap cursor-pointer select-none touch-manipulation transition-all duration-200 ${
               selectedType === 'BLOG'
-                ? 'bg-[#0e855c] text-[#ecfdf5] shadow-md shadow-[#10b981]/20'
-                : 'text-[#86b5a0] hover:text-[#d1fae5] hover:bg-[#0c241b]'
+                ? 'bg-[#3e8e7e] text-[#edf7f5] shadow-md shadow-[#3e8e7e]/20'
+                : 'text-[#8bb0a7] hover:text-[#dceee9] hover:bg-[#152a25]'
             }`}
           >
             <BookOpenText className="w-3.5 h-3.5" />
             <span>Blog & Jurnal</span>
-            <span className="px-1.5 py-0.2 rounded-full text-[10px] bg-black/25 text-[#d1fae5]">
+            <span className="px-1.5 py-0.2 rounded-full text-[10px] bg-black/25 text-[#dceee9]">
               {totalBlog}
             </span>
           </button>
@@ -180,21 +180,21 @@ export function HomeExplorer({ initialItems, isAdmin, defaultType }: Props) {
         {/* Search input & Admin Action */}
         <div className="flex items-center gap-2 flex-1 max-w-lg justify-end">
           <div className="relative flex-1">
-            <Search className="absolute left-3.5 top-1/2 -translate-y-1/2 w-4 h-4 text-[#648d7c]" />
+            <Search className="absolute left-3.5 top-1/2 -translate-y-1/2 w-4 h-4 text-[#64887f]" />
             <input
               type="text"
               value={searchQuery}
               onChange={(e) => setSearchQuery(e.target.value)}
               placeholder="Cari tugas, jurnal, mata kuliah, dosen, atau tech..."
-              className="w-full pl-10 pr-8 py-2 text-xs rounded-xl bg-[#040d0a] border border-[#163a2c] text-[#d1fae5] placeholder-[#527868] focus:outline-none focus:border-[#10b981] focus:ring-1 focus:ring-[#10b981] transition"
+              className="w-full pl-10 pr-8 py-2 text-xs rounded-xl bg-[#091311] border border-[#1f3f38] text-[#dceee9] placeholder-[#54766d] focus:outline-none focus:border-[#3e8e7e] focus:ring-1 focus:ring-[#3e8e7e] transition"
             />
             {searchQuery && (
               <button
                 type="button"
                 onClick={() => setSearchQuery('')}
-                className="absolute right-3 top-1/2 -translate-y-1/2 text-xs text-[#648d7c] hover:text-[#a7f3d0] cursor-pointer p-1"
+                className="absolute right-3 top-1/2 -translate-y-1/2 text-xs text-[#64887f] hover:text-[#b5ddd4] cursor-pointer p-1"
               >
-                ✕
+                âœ•
               </button>
             )}
           </div>
@@ -202,7 +202,7 @@ export function HomeExplorer({ initialItems, isAdmin, defaultType }: Props) {
           {isAdmin ? (
             <Link
               href="/admin"
-              className="flex items-center gap-1.5 px-3.5 py-2 rounded-xl text-xs font-semibold bg-[#0d7a55] hover:bg-[#109467] text-[#ecfdf5] border border-[#10b981]/30 shadow-md shadow-[#10b981]/15 transition shrink-0 cursor-pointer"
+              className="flex items-center gap-1.5 px-3.5 py-2 rounded-xl text-xs font-semibold bg-[#3e8e7e] hover:bg-[#4aa391] text-[#edf7f5] border border-[#3e8e7e]/30 shadow-md shadow-[#3e8e7e]/15 transition shrink-0 cursor-pointer"
               title="Dashboard Admin Hafidz"
             >
               <Sparkles className="w-3.5 h-3.5" />
@@ -211,10 +211,10 @@ export function HomeExplorer({ initialItems, isAdmin, defaultType }: Props) {
           ) : (
             <Link
               href="/login"
-              className="flex items-center gap-1.5 px-3.5 py-2 rounded-xl text-xs font-medium text-[#86b5a0] hover:text-[#d1fae5] bg-[#040d0a] hover:bg-[#0c241b] border border-[#163a2c] transition shrink-0 cursor-pointer"
+              className="flex items-center gap-1.5 px-3.5 py-2 rounded-xl text-xs font-medium text-[#8bb0a7] hover:text-[#dceee9] bg-[#091311] hover:bg-[#152a25] border border-[#1f3f38] transition shrink-0 cursor-pointer"
               title="Login Admin Hafidz"
             >
-              <Shield className="w-3.5 h-3.5 text-[#34d399]" />
+              <Shield className="w-3.5 h-3.5 text-[#5ea898]" />
               <span className="hidden sm:inline">Login Admin</span>
             </Link>
           )}
@@ -224,8 +224,8 @@ export function HomeExplorer({ initialItems, isAdmin, defaultType }: Props) {
       {/* Secondary Filters */}
       <div className="flex flex-wrap items-center justify-between gap-3 text-xs">
         <div className="flex flex-wrap items-center gap-2">
-          <div className="flex items-center gap-1.5 text-[#86b5a0] font-medium">
-            <Filter className="w-3.5 h-3.5 text-[#34d399]" />
+          <div className="flex items-center gap-1.5 text-[#8bb0a7] font-medium">
+            <Filter className="w-3.5 h-3.5 text-[#5ea898]" />
             <span>Filter Status:</span>
           </div>
           {(['ALL', 'SIAP_DICEK', 'REVISI', 'SELESAI'] as const).map((st) => (
@@ -235,8 +235,8 @@ export function HomeExplorer({ initialItems, isAdmin, defaultType }: Props) {
               onClick={() => setStatusFilter(st)}
               className={`px-3 py-1 rounded-lg border cursor-pointer select-none touch-manipulation transition ${
                 statusFilter === st
-                  ? 'bg-[#10b981]/15 border-[#10b981]/60 text-[#6ee7b7] font-semibold shadow-sm'
-                  : 'bg-[#081712]/70 border-[#163a2c] text-[#86b5a0] hover:text-[#d1fae5] hover:bg-[#0c241b]'
+                  ? 'bg-[#3e8e7e]/15 border-[#3e8e7e]/60 text-[#84c2b5] font-semibold shadow-sm'
+                  : 'bg-[#0f1e1b]/70 border-[#1f3f38] text-[#8bb0a7] hover:text-[#dceee9] hover:bg-[#152a25]'
               }`}
             >
               {st === 'ALL'
@@ -252,11 +252,11 @@ export function HomeExplorer({ initialItems, isAdmin, defaultType }: Props) {
 
         {categories.length > 0 && (
           <div className="flex items-center gap-2">
-            <span className="text-[#86b5a0]">Kategori:</span>
+            <span className="text-[#8bb0a7]">Kategori:</span>
             <select
               value={categoryFilter}
               onChange={(e) => setCategoryFilter(e.target.value)}
-              className="px-3 py-1 rounded-lg bg-[#081712] border border-[#163a2c] text-[#a7f3d0] focus:outline-none focus:border-[#10b981] cursor-pointer"
+              className="px-3 py-1 rounded-lg bg-[#0f1e1b] border border-[#1f3f38] text-[#b5ddd4] focus:outline-none focus:border-[#3e8e7e] cursor-pointer"
             >
               <option value="ALL">Semua Kategori</option>
               {categories.map((c) => (
@@ -277,12 +277,12 @@ export function HomeExplorer({ initialItems, isAdmin, defaultType }: Props) {
           ))}
         </div>
       ) : (
-        <div className="text-center py-16 px-4 rounded-3xl border border-dashed border-[#163a2c] bg-[#081712]/35">
-          <Sparkles className="w-10 h-10 text-[#2b634b] mx-auto mb-3" />
-          <h4 className="text-base font-semibold text-[#a7f3d0]">
+        <div className="text-center py-16 px-4 rounded-3xl border border-dashed border-[#1f3f38] bg-[#0f1e1b]/35">
+          <Sparkles className="w-10 h-10 text-[#346b5e] mx-auto mb-3" />
+          <h4 className="text-base font-semibold text-[#b5ddd4]">
             Tidak ada tugas, portofolio, atau artikel yang sesuai
           </h4>
-          <p className="text-xs text-[#648d7c] mt-1 max-w-sm mx-auto">
+          <p className="text-xs text-[#64887f] mt-1 max-w-sm mx-auto">
             Coba ubah kata kunci pencarian atau sesuaikan pilihan filter tab di atas.
           </p>
           {(searchQuery || statusFilter !== 'ALL' || categoryFilter !== 'ALL' || selectedType !== 'ALL') && (
@@ -294,7 +294,7 @@ export function HomeExplorer({ initialItems, isAdmin, defaultType }: Props) {
                 setCategoryFilter('ALL');
                 handleTypeSelect('ALL');
               }}
-              className="mt-4 px-4 py-1.5 rounded-lg text-xs font-medium bg-[#0d7a55] hover:bg-[#109467] text-[#ecfdf5] cursor-pointer transition"
+              className="mt-4 px-4 py-1.5 rounded-lg text-xs font-medium bg-[#3e8e7e] hover:bg-[#4aa391] text-[#edf7f5] cursor-pointer transition"
             >
               Reset Semua Filter
             </button>

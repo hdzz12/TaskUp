@@ -30,24 +30,24 @@ export default async function AdminDashboardPage() {
   const siapDicek = items.filter((i) => i.type === 'TUGAS' && i.status === 'SIAP_DICEK').length;
 
   return (
-    <div className="min-h-screen bg-[var(--background)] text-[#d8efe4] pb-20">
+    <div className="min-h-screen bg-[var(--background)] text-[#d5ebe6] pb-20">
       {/* Top Header */}
-      <header className="border-b border-[#163a2c] bg-[#040d0a]/90 backdrop-blur-md sticky top-0 z-30">
+      <header className="border-b border-[#1f3f38] bg-[#091311]/90 backdrop-blur-md sticky top-0 z-30">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between">
           <div className="flex items-center gap-3">
             <Link
               href="/"
-              className="p-2 rounded-lg bg-[#081712] hover:bg-[#0e2a1f] text-[#86b5a0] hover:text-[#d1fae5] border border-[#163a2c] transition"
+              className="p-2 rounded-lg bg-[#0f1e1b] hover:bg-[#17302a] text-[#8bb0a7] hover:text-[#dceee9] border border-[#1f3f38] transition"
               title="Lihat Website Publik"
             >
               <ArrowLeft className="w-4 h-4" />
             </Link>
             <div>
-              <div className="flex items-center gap-2 font-bold text-[#d1fae5] text-sm sm:text-base">
-                <Shield className="w-4 h-4 text-[#34d399]" />
+              <div className="flex items-center gap-2 font-bold text-[#dceee9] text-sm sm:text-base">
+                <Shield className="w-4 h-4 text-[#5ea898]" />
                 <span>Admin Dashboard Hafidz</span>
               </div>
-              <p className="text-[11px] text-[#7ea896]">
+              <p className="text-[11px] text-[#7ea39a]">
                 Pusat Kelola Tugas, Portofolio & Blog Jurnal (CRUD)
               </p>
             </div>
@@ -56,7 +56,7 @@ export default async function AdminDashboardPage() {
           <div className="flex items-center gap-3">
             <Link
               href="/admin/new"
-              className="flex items-center gap-1.5 px-3.5 py-1.5 rounded-lg text-xs font-semibold bg-[#0d7a55] hover:bg-[#109467] text-[#ecfdf5] border border-[#10b981]/30 shadow-md shadow-[#10b981]/20 transition"
+              className="flex items-center gap-1.5 px-3.5 py-1.5 rounded-lg text-xs font-semibold bg-[#3e8e7e] hover:bg-[#4aa391] text-[#edf7f5] border border-[#3e8e7e]/30 shadow-md shadow-[#3e8e7e]/20 transition"
             >
               <Plus className="w-4 h-4" />
               <span>Tambah Baru</span>
@@ -72,7 +72,7 @@ export default async function AdminDashboardPage() {
         <div
           className={`p-4 sm:p-5 rounded-2xl border flex flex-col md:flex-row items-start md:items-center justify-between gap-4 ${
             dbStatus.isDatabaseConnected
-              ? 'bg-[#081c14] border-[#10b981]/35 text-[#a7f3d0]'
+              ? 'bg-[#10221e] border-[#3e8e7e]/35 text-[#b5ddd4]'
               : 'bg-amber-950/20 border-amber-500/30 text-amber-200'
           }`}
         >
@@ -80,7 +80,7 @@ export default async function AdminDashboardPage() {
             <div
               className={`p-2 rounded-xl mt-0.5 ${
                 dbStatus.isDatabaseConnected
-                  ? 'bg-[#10b981]/20 text-[#34d399]'
+                  ? 'bg-[#3e8e7e]/20 text-[#5ea898]'
                   : 'bg-amber-500/20 text-amber-400'
               }`}
             >
@@ -96,14 +96,14 @@ export default async function AdminDashboardPage() {
                 <span
                   className={`text-[10px] px-2 py-0.5 rounded-full font-bold uppercase ${
                     dbStatus.isDatabaseConnected
-                      ? 'bg-[#10b981]/20 text-[#6ee7b7]'
+                      ? 'bg-[#3e8e7e]/20 text-[#84c2b5]'
                       : 'bg-amber-500/20 text-amber-400'
                   }`}
                 >
                   {dbStatus.isDatabaseConnected ? 'Neon Cloud' : 'Local JSON'}
                 </span>
               </div>
-              <p className="text-xs text-[#7ea896] mt-1">
+              <p className="text-xs text-[#7ea39a] mt-1">
                 {dbStatus.isDatabaseConnected
                   ? 'Data tugas, portofolio, dan blog jurnal Anda tersimpan aman di Neon Serverless PostgreSQL.'
                   : 'Operasi CRUD berjalan menggunakan penyimpanan lokal. Hubungkan Neon Postgres di Vercel untuk mode cloud.'}
@@ -112,10 +112,10 @@ export default async function AdminDashboardPage() {
           </div>
 
           {!dbStatus.isDatabaseConnected && (
-            <div className="text-xs bg-[#05100c] px-3.5 py-2 rounded-xl border border-[#163a2c] text-[#a7f3d0] shrink-0">
+            <div className="text-xs bg-[#0b1714] px-3.5 py-2 rounded-xl border border-[#1f3f38] text-[#b5ddd4] shrink-0">
               <span className="font-semibold text-amber-400">Cara Hubungkan Neon di Vercel:</span>
-              <div className="text-[11px] text-[#7ea896] mt-0.5">
-                Vercel Dashboard → Tab <strong>Storage</strong> → Pilih <strong>Neon Postgres</strong> → Klik <strong>Connect</strong>.
+              <div className="text-[11px] text-[#7ea39a] mt-0.5">
+                Vercel Dashboard â†’ Tab <strong>Storage</strong> â†’ Pilih <strong>Neon Postgres</strong> â†’ Klik <strong>Connect</strong>.
               </div>
             </div>
           )}
@@ -123,40 +123,40 @@ export default async function AdminDashboardPage() {
 
         {/* Stats Grid */}
         <div className="grid grid-cols-2 lg:grid-cols-4 gap-4">
-          <div className="p-4 rounded-2xl bg-[#081712]/80 border border-[#163a2c]">
-            <div className="flex items-center justify-between text-[#86b5a0] text-xs mb-1">
+          <div className="p-4 rounded-2xl bg-[#0f1e1b]/80 border border-[#1f3f38]">
+            <div className="flex items-center justify-between text-[#8bb0a7] text-xs mb-1">
               <span>Tugas Kuliah</span>
-              <GraduationCap className="w-4 h-4 text-[#34d399]" />
+              <GraduationCap className="w-4 h-4 text-[#5ea898]" />
             </div>
-            <div className="text-2xl font-bold text-[#d1fae5]">{totalTugas}</div>
-            <div className="text-[11px] text-[#648d7c] mt-0.5">Mata Kuliah Dosen</div>
+            <div className="text-2xl font-bold text-[#dceee9]">{totalTugas}</div>
+            <div className="text-[11px] text-[#64887f] mt-0.5">Mata Kuliah Dosen</div>
           </div>
 
-          <div className="p-4 rounded-2xl bg-[#081712]/80 border border-[#163a2c]">
-            <div className="flex items-center justify-between text-[#86b5a0] text-xs mb-1">
+          <div className="p-4 rounded-2xl bg-[#0f1e1b]/80 border border-[#1f3f38]">
+            <div className="flex items-center justify-between text-[#8bb0a7] text-xs mb-1">
               <span>Portofolio</span>
-              <FolderGit2 className="w-4 h-4 text-[#34d399]" />
+              <FolderGit2 className="w-4 h-4 text-[#5ea898]" />
             </div>
-            <div className="text-2xl font-bold text-[#d1fae5]">{totalPorto}</div>
-            <div className="text-[11px] text-[#648d7c] mt-0.5">Proyek Showcase</div>
+            <div className="text-2xl font-bold text-[#dceee9]">{totalPorto}</div>
+            <div className="text-[11px] text-[#64887f] mt-0.5">Proyek Showcase</div>
           </div>
 
-          <div className="p-4 rounded-2xl bg-[#081712]/80 border border-[#163a2c]">
-            <div className="flex items-center justify-between text-[#86b5a0] text-xs mb-1">
+          <div className="p-4 rounded-2xl bg-[#0f1e1b]/80 border border-[#1f3f38]">
+            <div className="flex items-center justify-between text-[#8bb0a7] text-xs mb-1">
               <span>Blog & Jurnal</span>
-              <BookOpenText className="w-4 h-4 text-[#6ee7b7]" />
+              <BookOpenText className="w-4 h-4 text-[#84c2b5]" />
             </div>
-            <div className="text-2xl font-bold text-[#a7f3d0]">{totalBlog}</div>
-            <div className="text-[11px] text-[#648d7c] mt-0.5">Resume & Artikel</div>
+            <div className="text-2xl font-bold text-[#b5ddd4]">{totalBlog}</div>
+            <div className="text-[11px] text-[#64887f] mt-0.5">Resume & Artikel</div>
           </div>
 
-          <div className="p-4 rounded-2xl bg-[#0d7a55]/15 border border-[#10b981]/30">
-            <div className="flex items-center justify-between text-[#6ee7b7] text-xs mb-1">
+          <div className="p-4 rounded-2xl bg-[#3e8e7e]/15 border border-[#3e8e7e]/30">
+            <div className="flex items-center justify-between text-[#84c2b5] text-xs mb-1">
               <span>Siap Dicek Dosen</span>
-              <Clock className="w-4 h-4 text-[#34d399]" />
+              <Clock className="w-4 h-4 text-[#5ea898]" />
             </div>
-            <div className="text-2xl font-bold text-[#34d399]">{siapDicek}</div>
-            <div className="text-[11px] text-[#6ee7b7]/70 mt-0.5">Perlu Pemeriksaan</div>
+            <div className="text-2xl font-bold text-[#5ea898]">{siapDicek}</div>
+            <div className="text-[11px] text-[#84c2b5]/70 mt-0.5">Perlu Pemeriksaan</div>
           </div>
         </div>
 
@@ -164,10 +164,10 @@ export default async function AdminDashboardPage() {
         <div className="pt-2">
           <div className="flex items-center justify-between mb-4">
             <div>
-              <h2 className="text-lg font-bold text-[#d1fae5]">
+              <h2 className="text-lg font-bold text-[#dceee9]">
                 Daftar Semua Konten ({items.length})
               </h2>
-              <p className="text-xs text-[#7ea896]">
+              <p className="text-xs text-[#7ea39a]">
                 Klik judul untuk melihat halaman publik, gunakan tombol aksi untuk edit status atau hapus data.
               </p>
             </div>
