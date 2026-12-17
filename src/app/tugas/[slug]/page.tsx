@@ -71,7 +71,7 @@ export default async function TugasDetailPage({ params }: Props) {
               className="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-lg text-xs font-semibold bg-[#3e8e7e] hover:bg-[#4aa391] text-[#edf7f5] border border-[#3e8e7e]/30 shadow-md shadow-[#3e8e7e]/15 transition"
             >
               <Edit className="w-3.5 h-3.5" />
-              <span>Edit Data (Admin)</span>
+              <span>Edit Data</span>
             </Link>
           )}
         </div>

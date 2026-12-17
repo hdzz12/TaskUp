@@ -115,7 +115,7 @@ export default async function AdminDashboardPage() {
             <div className="text-xs bg-[#0b1714] px-3.5 py-2 rounded-xl border border-[#1f3f38] text-[#b5ddd4] shrink-0">
               <span className="font-semibold text-amber-400">Cara Hubungkan Neon di Vercel:</span>
               <div className="text-[11px] text-[#7ea39a] mt-0.5">
-                Vercel Dashboard â†’ Tab <strong>Storage</strong> â†’ Pilih <strong>Neon Postgres</strong> â†’ Klik <strong>Connect</strong>.
+                Vercel Dashboard Tab <strong>Storage</strong> Pilih <strong>Neon Postgres</strong> Klik <strong>Connect</strong>.
               </div>
             </div>
           )}
