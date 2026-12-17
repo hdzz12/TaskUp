@@ -154,7 +154,6 @@ export function ItemCard({ item, isAdmin }: Props) {
           className="text-xs font-semibold text-[#5ea898] hover:text-[#84c2b5] flex items-center gap-1 group/btn"
         >
           <span>{isBlog ? 'Baca Artikel & Resume' : 'Detail Lengkap'}</span>
-          <span className="group-hover/btn:translate-x-0.5 transition-transform">â†’</span>
         </Link>
 
         <div className="flex items-center gap-1.5">

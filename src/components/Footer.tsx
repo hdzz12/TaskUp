@@ -48,7 +48,7 @@ export function Footer() {
           <p>
             Â© {new Date().getFullYear()} Muhammad Hafidz. Hosted on Vercel & Powered by Neon PostgreSQL.
             <Link href="/login" className="text-[#84c2b5]/70 hover:text-[#84c2b5] transition ml-2">
-              â€¢ Login Admin
+              Login Admin
             </Link>
           </p>
           <p className="flex items-center gap-1">

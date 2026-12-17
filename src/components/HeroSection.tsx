@@ -106,7 +106,6 @@ export function HeroSection({ stats }: Props) {
         <div className="w-full lg:w-84 shrink-0 p-6 rounded-3xl bg-gradient-to-b from-[#122420]/95 to-[#0b1714]/95 border border-[#1f3f38] shadow-2xl shadow-black/40 backdrop-blur-md">
           <div className="flex items-center justify-between text-xs font-semibold uppercase tracking-wider text-[#84c2b5] mb-4 pb-3 border-b border-[#1b3831]">
             <span>Ringkasan Akademik</span>
-            <span className="w-2 h-2 rounded-full bg-[#3e8e7e]" />
           </div>
 
           <div className="grid grid-cols-2 gap-3.5">
